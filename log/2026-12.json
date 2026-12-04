@@ -4,9 +4,11 @@
     "2026-12-03": {
       "run": {
         "mi": 1.5,
-        "planned": 1.5
+        "planned": 1.5,
+        "effort": "steady",
+        "note": "Thailand treadmill, in KM, a little goofy"
       },
-      "updated": "2026-12-04T07:38:53.934Z"
+      "updated": "2026-12-04T07:39:12.613Z"
     }
   }
 }
