@@ -44,16 +44,29 @@
             "carbs": 3,
             "fat": 2.5,
             "fiber": 1
+          },
+          {
+            "time": "2:30 PM",
+            "meal": "Lunch",
+            "name": "Skillet hash: 85/15 turkey + canned potatoes",
+            "qty": "113 g turkey (raw), 270 g drained potatoes, 32 g salsa",
+            "kcal": 390,
+            "protein": 23,
+            "carbs": 39,
+            "fat": 18,
+            "fiber": 6,
+            "sodium": 1230,
+            "basis": "estimate"
           }
         ],
-        "kcal": 563,
-        "protein": 64,
-        "carbs": 58,
-        "fat": 10,
-        "fiber": 8,
-        "sodium": 170
+        "kcal": 953,
+        "protein": 87,
+        "carbs": 97,
+        "fat": 28,
+        "fiber": 14,
+        "sodium": 1400
       },
-      "updated": "2026-12-14T19:26:04.783Z"
+      "updated": "2026-12-14T19:30:32Z"
     }
   }
 }
