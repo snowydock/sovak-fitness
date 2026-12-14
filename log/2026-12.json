@@ -57,16 +57,45 @@
             "fiber": 6,
             "sodium": 1230,
             "basis": "estimate"
+          },
+          {
+            "time": "6:46 PM",
+            "meal": "Dinner",
+            "name": "Sheet-pan chicken fajitas (prep-ahead), no onion",
+            "qty": "1 serving",
+            "amount": 1,
+            "unit": "serving",
+            "kcal": 265,
+            "protein": 38,
+            "carbs": 11,
+            "fat": 7,
+            "basis": "library",
+            "food_id": "tsk-sheet-pan-chicken-fajitas-prep-ahead"
+          },
+          {
+            "time": "6:46 PM",
+            "meal": "Dinner",
+            "name": "Mission Carb Balance tortilla",
+            "qty": "2 tortillas",
+            "amount": 2,
+            "unit": "serving",
+            "kcal": 160,
+            "protein": 10,
+            "carbs": 38,
+            "fat": 7,
+            "fiber": 30,
+            "basis": "library",
+            "food_id": "carb-balance-tortilla"
           }
         ],
-        "kcal": 953,
-        "protein": 87,
-        "carbs": 97,
-        "fat": 28,
-        "fiber": 14,
+        "kcal": 1378,
+        "protein": 135,
+        "carbs": 146,
+        "fat": 42,
+        "fiber": 44,
         "sodium": 1400
       },
-      "updated": "2026-12-14T19:33:10Z",
+      "updated": "2026-12-14T23:46:54Z",
       "weight": 181.6,
       "monthly": {
         "bf": 22.7
