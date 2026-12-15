@@ -208,16 +208,46 @@
             "carbs": 3,
             "fat": 2.5,
             "fiber": 1
+          },
+          {
+            "name": "Chobani Greek yogurt, strawberry",
+            "qty": "1 container (5.3 oz)",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "chobani-strawberry",
+            "meal": "Snacks",
+            "time": "5:09 PM",
+            "kcal": 110,
+            "protein": 11,
+            "carbs": 13,
+            "fat": 1.5,
+            "fiber": 0
+          },
+          {
+            "name": "Chobani plain nonfat Greek yogurt",
+            "qty": "200 g",
+            "amount": 200,
+            "unit": "g",
+            "basis": "library",
+            "food_id": "chobani-plain-nf",
+            "meal": "Snacks",
+            "time": "5:09 PM",
+            "kcal": 120,
+            "protein": 20,
+            "carbs": 7.2,
+            "fat": 0,
+            "fiber": 0
           }
         ],
-        "kcal": 1448,
-        "protein": 140,
-        "carbs": 147,
-        "fat": 47,
+        "kcal": 1678,
+        "protein": 171,
+        "carbs": 167,
+        "fat": 48,
         "fiber": 44,
         "sodium": 1570
       },
-      "updated": "2026-12-15T21:52:20.552Z"
+      "updated": "2026-12-15T22:09:10.064Z"
     }
   }
 }
