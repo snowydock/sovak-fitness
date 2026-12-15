@@ -151,16 +151,58 @@
             "fiber": 0,
             "sodium": 170,
             "basis": "official"
+          },
+          {
+            "time": "4:52 PM",
+            "meal": "Lunch",
+            "name": "Skillet hash: 85/15 turkey + canned potatoes",
+            "qty": "113 g turkey (raw), 270 g drained potatoes, 32 g salsa",
+            "kcal": 390,
+            "protein": 23,
+            "carbs": 39,
+            "fat": 18,
+            "fiber": 6,
+            "sodium": 1230,
+            "basis": "estimate"
+          },
+          {
+            "time": "4:52 PM",
+            "meal": "Dinner",
+            "name": "Sheet-pan chicken fajitas (prep-ahead), no onion",
+            "qty": "1 serving",
+            "amount": 1,
+            "unit": "serving",
+            "kcal": 265,
+            "protein": 38,
+            "carbs": 11,
+            "fat": 7,
+            "basis": "library",
+            "food_id": "tsk-sheet-pan-chicken-fajitas-prep-ahead"
+          },
+          {
+            "time": "4:52 PM",
+            "meal": "Dinner",
+            "name": "Mission Carb Balance tortilla",
+            "qty": "2 tortillas",
+            "amount": 2,
+            "unit": "serving",
+            "kcal": 160,
+            "protein": 10,
+            "carbs": 38,
+            "fat": 7,
+            "fiber": 30,
+            "basis": "library",
+            "food_id": "carb-balance-tortilla"
           }
         ],
-        "kcal": 483,
-        "protein": 39,
-        "carbs": 56,
-        "fat": 12,
-        "fiber": 7,
-        "sodium": 340
+        "kcal": 1298,
+        "protein": 110,
+        "carbs": 144,
+        "fat": 44,
+        "fiber": 43,
+        "sodium": 1570
       },
-      "updated": "2026-12-15T15:55:58Z"
+      "updated": "2026-12-15T21:52:12.155Z"
     }
   }
 }
