@@ -86,21 +86,36 @@
             "fiber": 30,
             "basis": "library",
             "food_id": "carb-balance-tortilla"
+          },
+          {
+            "name": "Chobani Strawberries & Cream",
+            "qty": "1 cup",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "chobani-straw-cream",
+            "meal": "Snacks",
+            "time": "7:03 PM",
+            "kcal": 170,
+            "protein": 12,
+            "carbs": 20,
+            "fat": 4.5,
+            "fiber": 0
           }
         ],
-        "kcal": 1378,
-        "protein": 135,
-        "carbs": 146,
-        "fat": 42,
+        "kcal": 1548,
+        "protein": 147,
+        "carbs": 166,
+        "fat": 46,
         "fiber": 44,
         "sodium": 1400
       },
-      "updated": "2026-12-14T23:46:54Z",
       "weight": 181.6,
       "monthly": {
         "bf": 22.7
       },
-      "notes": "100-day Day 1 starting line. First morning home after long-haul travel from Bangkok; weight likely inflated by water/sodium. Hume 22.7%."
+      "notes": "100-day Day 1 starting line. First morning home after long-haul travel from Bangkok; weight likely inflated by water/sodium. Hume 22.7%.",
+      "updated": "2026-12-15T00:03:54.798Z"
     }
   }
 }
