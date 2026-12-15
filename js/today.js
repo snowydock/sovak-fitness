@@ -1,9 +1,9 @@
-import { store, targetsFor, compressImage, todayISO, addDays, getDay, RAW, parseISO, plannedOn } from "./store.js?v=202611251534";
-import { h, esc, fmt, numOrNull, md, icon, dateNav, sheet } from "./ui.js?v=202611251534";
-import { parseLoseIt, parseReportText, parseLoseItReport, pdfToLines } from "./parsers.js?v=202611251534";
-import { isClosedDate, token, saveFood } from "./store.js?v=202611251534";
-import { buildSummary } from "./summary.js?v=202611251534";
-import { VERSION } from "./version.js?v=202611251534";
+import { store, targetsFor, compressImage, todayISO, addDays, getDay, RAW, parseISO, plannedOn, monthOf, hasMonth, loadMonth } from "./store.js?v=202612152150";
+import { h, esc, fmt, numOrNull, md, icon, dateNav, sheet } from "./ui.js?v=202612152150";
+import { parseLoseIt, parseReportText, parseLoseItReport, pdfToLines } from "./parsers.js?v=202612152150";
+import { isClosedDate, token, saveFood } from "./store.js?v=202612152150";
+import { buildSummary } from "./summary.js?v=202612152150";
+import { VERSION } from "./version.js?v=202612152150";
 
 const DAY_TYPES = [["normal", "Normal"], ["light_social", "Light social"], ["heavy_social", "Heavy social"], ["travel", "Travel"]];
 const ACTS = ["Run", "Walk", "Cardio", "Sport"];
@@ -142,7 +142,7 @@ export function renderToday(root, ctx) {
 
   /* ---------- Meals ---------- */
   const pw = prevWeight(date);
-  root.appendChild(h(`<section class="meals"><div class="row between sec-h"><h2>Meals</h2><small class="fine"></small></div><div data-meals></div></section>`));
+  root.appendChild(h(`<section class="meals"><div class="row between sec-h"><h2>Meals</h2>${future ? "" : `<button class="link copyfrom" data-copyfrom>${icon.paste}<span>Copy from a day</span></button>`}</div><div data-meals></div></section>`));
   const renderMeals = () => { root.querySelector("[data-meals]").innerHTML = mealsHtml(state.day.food || {}, !future); };
 
   /* ---------- Weight & steps ---------- */
@@ -301,6 +301,69 @@ export function renderToday(root, ctx) {
     draw(); drawTray();
   }
 
+  /* ---------- Copy foods from another day ---------- */
+  // Pick a day, tick the foods to reuse, and add them here. Meals carry over unless you pick one.
+  const dayLabel = d => d === addDays(today, -1) ? "Yesterday" : parseISO(d).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" });
+  const foodItemsOn = d => (getDay(d)?.food?.items || []).filter(i => i.kcal != null);
+  async function ensureMonth(d) { const ym = monthOf(d); if (!hasMonth(ym)) { try { await loadMonth(ym); } catch (e) { console.warn(e); } } }
+  async function openCopyFrom() {
+    const fd0 = state.day.food || {};
+    if (fd0.source && fd0.source !== "claude" && fd0.kcal != null) return ctx.toast("This day's food came from Lose It. Clear the numbers under Add or fix manually to log by meal.", true);
+    // Recent days with food, newest first (up to 30 days back).
+    await ensureMonth(addDays(date, -30));
+    const recent = [];
+    for (let i = 1; i <= 30 && recent.length < 7; i++) { const d = addDays(date, -i); if (foodItemsOn(d).length) recent.push(d); }
+    let from = recent[0] || addDays(date, -1);
+    const s = sheet(`<div class="sheet-h"><h2>Copy from a day</h2><button class="iconbtn" data-close aria-label="Close">${icon.x}</button></div>
+      <div class="chips cf-days" data-cfdays>${recent.map(d => `<button type="button" class="chip" data-cfday="${d}">${esc(dayLabel(d))}</button>`).join("")}
+        <label class="chip cf-pick">Other date<input type="date" data-cfdate max="${esc(addDays(today, 0))}" value="${esc(from)}"></label></div>
+      <div class="row between cf-bar"><button type="button" class="link" data-cfall>Select all</button>
+        <label class="cf-into"><span>Put in</span><select data-cfinto><option value="">Same meals</option>${MEALS.map(m => `<option>${esc(m)}</option>`).join("")}</select></label></div>
+      <div class="rlist" data-cflist></div>
+      <div class="cf-foot"><button class="btn primary wide" data-cfgo disabled>Copy</button></div>`, "Copy from a day");
+    const el = s.el, list = el.querySelector("[data-cflist]"), go = el.querySelector("[data-cfgo]"), into = el.querySelector("[data-cfinto]");
+    let items = [];
+    const picked = () => [...list.querySelectorAll("input[data-cfi]:checked")].map(i => items[Number(i.dataset.cfi)]);
+    const update = () => {
+      const p = picked();
+      go.disabled = !p.length;
+      go.textContent = p.length ? `Copy ${p.length} to ${md(date)} · ${fmt(sumOf(p, "kcal"))} kcal` : "Pick foods to copy";
+      el.querySelector("[data-cfall]").textContent = p.length === items.length && items.length ? "Clear all" : "Select all";
+    };
+    const draw = async () => {
+      el.querySelectorAll("[data-cfday]").forEach(b => b.classList.toggle("on", b.dataset.cfday === from));
+      el.querySelector("[data-cfdate]").value = from;
+      list.innerHTML = `<p class="fine">Loading…</p>`;
+      await ensureMonth(from);
+      items = foodItemsOn(from);
+      if (!items.length) { list.innerHTML = `<p class="fine">Nothing logged by meal on ${esc(dayLabel(from))}.</p>`; return update(); }
+      const groups = [...MEALS, "Other"].map(m => [m, items.map((it, i) => ({ it, i })).filter(x => (x.it.meal || "Other") === m)]).filter(([, g]) => g.length);
+      list.innerHTML = groups.map(([m, g]) => `<h4 class="cf-meal">${esc(m)} <b class="num">${fmt(sumOf(g.map(x => x.it), "kcal"))}</b></h4>` + g.map(({ it, i }) => `<label class="rrow">
+          <input type="checkbox" data-cfi="${i}">
+          <span class="rd"><b>${esc(it.name)}</b><small class="num">${esc([it.qty, it.protein != null ? `${fmt(it.protein)} g protein` : ""].filter(Boolean).join(" · "))}</small></span>
+          <b class="num">${fmt(it.kcal)}</b></label>`).join("")).join("");
+      update();
+    };
+    el.addEventListener("click", e => {
+      const b = e.target.closest("[data-cfday]");
+      if (b) { from = b.dataset.cfday; return draw(); }
+      if (e.target.closest("[data-cfall]")) { const all = picked().length !== items.length; list.querySelectorAll("input[data-cfi]").forEach(i => i.checked = all); return update(); }
+    });
+    el.querySelector("[data-cfdate]").addEventListener("change", e => { if (e.target.value && e.target.value !== date) { from = e.target.value; draw(); } });
+    list.addEventListener("change", update);
+    go.addEventListener("click", () => {
+      const p = picked(); if (!p.length) return;
+      const time = new Date().toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
+      const copies = p.map(it => { const c = { ...it, time }; if (into.value) c.meal = into.value; else if (!c.meal) delete c.meal; return c; });
+      const fd = (state.day.food ??= {});
+      fd.source = "claude"; fd.items = [...(fd.items || []), ...copies];
+      retotal(fd); ctx.changed(); refresh(); s.close();
+      ctx.toast(`Copied ${copies.length} from ${dayLabel(from)}`);
+      setTimeout(() => ctx.save(), 280);
+    });
+    draw();
+  }
+
   /* ---------- Change the amount of a food already in a meal ---------- */
   function openEditItem(idx) {
     const fd = state.day.food || {}, it = (fd.items || [])[idx], food = (store.foods || []).find(f => f.id === it?.food_id);
@@ -452,6 +515,7 @@ export function renderToday(root, ctx) {
       return;
     }
     if (b.dataset.dt) { state.day.day_type = b.dataset.dt; ctx.changed(); root.querySelectorAll("[data-dt]").forEach(x => { const on = x.dataset.dt === b.dataset.dt; x.classList.toggle("on", on); x.setAttribute("aria-checked", on); }); refresh(); return; }
+    if ("copyfrom" in b.dataset) return openCopyFrom();
     if (b.dataset.add != null) return openAddFood(b.dataset.add);
     if (b.dataset.edit != null) return openEditItem(Number(b.dataset.edit));
     if (b.dataset.del != null) {
