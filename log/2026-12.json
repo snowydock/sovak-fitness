@@ -193,16 +193,31 @@
             "fiber": 30,
             "basis": "library",
             "food_id": "carb-balance-tortilla"
+          },
+          {
+            "name": "Nurri protein shake (chocolate)",
+            "qty": "1 can (11 fl oz)",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "nurri",
+            "meal": "Snacks",
+            "time": "4:52 PM",
+            "kcal": 150,
+            "protein": 30,
+            "carbs": 3,
+            "fat": 2.5,
+            "fiber": 1
           }
         ],
-        "kcal": 1298,
-        "protein": 110,
-        "carbs": 144,
-        "fat": 44,
-        "fiber": 43,
+        "kcal": 1448,
+        "protein": 140,
+        "carbs": 147,
+        "fat": 47,
+        "fiber": 44,
         "sodium": 1570
       },
-      "updated": "2026-12-15T21:52:12.155Z"
+      "updated": "2026-12-15T21:52:20.552Z"
     }
   }
 }
