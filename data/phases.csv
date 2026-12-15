@@ -5,3 +5,4 @@ switzerland,Switzerland trip,Switzerland,2026-10-13,2026-10-20,maintenance,2750,
 cut-light-1c,Cut restart: 2050 flat,Cut · 2050,2026-10-21,2026-10-26,cut,2050,180,10000,Post-trip restart
 slow-cut-2,Slow cut: 2000 weekdays,Slow cut · 2000,2026-10-27,2026-12-01,cut,2000,180,10000,Weekdays 2000; up to 2 social days a week sized in advance (light 2300 / heavy 2700)
 bangkok,Bangkok trip,Bangkok,2026-12-02,2026-12-11,maintenance,2750,160,,Planned maintenance
+100-day,100-day challenge,100-day,2026-12-14,2027-03-23,cut,2200,180,10000,"Steps: 10k required, 15k goal (changed Day 2). Long-run days +100 kcal per mile beyond 6; no maintenance from Feb 1."

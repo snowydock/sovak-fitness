@@ -1,7 +1,7 @@
 {
-  "asof": "2026-10-01",
+  "asof": "2026-12-14",
   "targets": {
-    "kcal": 2000,
+    "kcal": 2200,
     "protein": 180,
     "steps": 10000,
     "fat": 65,
@@ -229,5 +229,7 @@
   },
   "claudeSession": "session_01C1Czw6zcyZDetMbYU5Udy9",
   "timezone": "America/New_York",
-  "foodChat": "de000f87-7594-4934-943c-82db3e2da54a"
+  "foodChat": "de000f87-7594-4934-943c-82db3e2da54a",
+  "stepsGoal": 15000,
+  "phase": "100-day"
 }
