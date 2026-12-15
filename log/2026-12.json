@@ -238,16 +238,30 @@
             "carbs": 7.2,
             "fat": 0,
             "fiber": 0
+          },
+          {
+            "name": "Greek pasta bake",
+            "qty": "1 serving",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "tsk-greek-pasta-bake",
+            "meal": "Lunch",
+            "time": "5:09 PM",
+            "kcal": 440,
+            "protein": 28,
+            "carbs": 30,
+            "fat": 22
           }
         ],
-        "kcal": 1678,
-        "protein": 171,
-        "carbs": 167,
-        "fat": 48,
+        "kcal": 2118,
+        "protein": 199,
+        "carbs": 197,
+        "fat": 70,
         "fiber": 44,
         "sodium": 1570
       },
-      "updated": "2026-12-15T22:09:10.064Z"
+      "updated": "2026-12-15T22:09:27.338Z"
     }
   }
 }
