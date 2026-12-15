@@ -138,16 +138,29 @@
             "fat": 7,
             "fiber": 7,
             "sodium": 170
+          },
+          {
+            "time": "10:55 AM",
+            "meal": "Snacks",
+            "name": "Happy Farms mozzarella string cheese (Aldi)",
+            "qty": "1 stick",
+            "kcal": 70,
+            "protein": 5,
+            "carbs": 1,
+            "fat": 5,
+            "fiber": 0,
+            "sodium": 170,
+            "basis": "official"
           }
         ],
-        "kcal": 413,
-        "protein": 34,
-        "carbs": 55,
-        "fat": 7,
+        "kcal": 483,
+        "protein": 39,
+        "carbs": 56,
+        "fat": 12,
         "fiber": 7,
-        "sodium": 170
+        "sodium": 340
       },
-      "updated": "2026-12-15T15:55:35.139Z"
+      "updated": "2026-12-15T15:55:58Z"
     }
   }
 }
