@@ -268,7 +268,32 @@
     },
     "2026-12-16": {
       "weight": 177.3,
-      "updated": "2026-12-16T12:16:15Z"
+      "food": {
+        "source": "claude",
+        "items": [
+          {
+            "name": "Crystal Farms mozzarella string cheese",
+            "qty": "1 stick",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "string-cheese",
+            "meal": "Snacks",
+            "time": "8:30 AM",
+            "kcal": 70,
+            "protein": 6,
+            "carbs": 1,
+            "fat": 4.5,
+            "fiber": 0
+          }
+        ],
+        "kcal": 70,
+        "protein": 6,
+        "carbs": 1,
+        "fat": 5,
+        "fiber": 0
+      },
+      "updated": "2026-12-16T13:30:47.660Z"
     }
   }
 }
