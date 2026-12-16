@@ -1,6 +1,6 @@
-import { store, liftHistory, todayISO, getDay } from "./store.js?v=202612152150";
-import { h, esc, fmt, numOrNull, md, icon, dateNav } from "./ui.js?v=202612152150";
-import { parseNotes } from "./parsers.js?v=202612152150";
+import { store, liftHistory, todayISO, getDay } from "./store.js?v=202612161428";
+import { h, esc, fmt, numOrNull, md, icon, dateNav } from "./ui.js?v=202612161428";
+import { parseNotes } from "./parsers.js?v=202612161428";
 
 function sessionKey(name = "") {
   if (/upper\s*a/i.test(name)) return "Upper A";
@@ -16,8 +16,20 @@ function suggestSession(date, hist, rotation) {
   return [...rotation].sort((a, b) => (last[a] || "").localeCompare(last[b] || "") || rotation.indexOf(a) - rotation.indexOf(b))[0];
 }
 
-function lastFor(name, date, hist) {
-  const rows = hist.filter(r => r.exercise === name && r.date < date && r.set_type !== "drop");
+const isVol = (s = "") => /volume/i.test(s);
+
+// Heavy and Volume days alternate per session; suggest whichever this session didn't do last time.
+function variantFor(base, date, hist, prog) {
+  const vol = base + (prog.volumeSuffix || " · Volume");
+  if (!prog.sessions[vol]) return base;
+  let last = null;
+  for (const r of hist) if (r.date < date && sessionKey(r.session) === base && (!last || r.date > last.date)) last = r;
+  return last && !isVol(last.session) ? vol : base;
+}
+
+// History is kept apart by variant so a Volume day never suggests heavy weights, and vice versa.
+function lastFor(name, date, hist, session) {
+  const rows = hist.filter(r => r.exercise === name && r.date < date && r.set_type !== "drop" && isVol(r.session) === isVol(session));
   if (!rows.length) return null;
   const d = rows.reduce((m, r) => (r.date > m ? r.date : m), "");
   const sets = rows.filter(r => r.date === d).sort((a, b) => Number(a.set) - Number(b.set));
@@ -42,7 +54,8 @@ export function renderLift(root, ctx) {
   const date = state.date, prog = store.program;
   const hist = liftHistory().filter(r => r.date !== date);
   const rotation = prog.rotation;
-  const suggested = suggestSession(date, hist, rotation);
+  const suggested = variantFor(suggestSession(date, hist, rotation), date, hist, prog);
+  const vsuf = prog.volumeSuffix || " · Volume";
 
   state.day.lift ??= { session: suggested, exercises: [] };
   const L = state.day.lift;
@@ -61,7 +74,8 @@ export function renderLift(root, ctx) {
 
   const top = h(`<section class="card form">
     <div class="row between"><h2>Session</h2><span class="tag">Next up: ${esc(suggested)}</span></div>
-    <div class="seg">${[...rotation, "Other"].map(s => `<button class="${L.session === s ? "on" : ""}" data-session="${s}">${s}</button>`).join("")}</div>
+    <div class="seg">${[...rotation, "Other"].map(s => `<button class="${L.session === s || L.session === s + vsuf ? "on" : ""}" data-session="${s}">${s}</button>`).join("")}</div>
+    ${prog.sessions[(sessionKey(L.session) || "") + vsuf] ? `<div class="seg">${["Heavy", "Volume"].map(v => `<button class="${(v === "Volume") === isVol(L.session) ? "on" : ""}" data-variant="${v}">${v}</button>`).join("")}</div>` : ""}
     <div class="stats3">
       <div><b class="num" data-st-ex>0</b><small>exercises</small></div>
       <div><b class="num" data-st-sets>0</b><small>sets</small></div>
@@ -82,7 +96,7 @@ export function renderLift(root, ctx) {
 
   rows.forEach((ex, i) => {
     const spec = template.find(s => s.name === ex.name);
-    const last = lastFor(ex.name, date, hist);
+    const last = lastFor(ex.name, date, hist, L.session);
     const tg = targetFor(spec, last);
     ex.target = tg.w;
     const range = spec ? `${spec.sets} × ${spec.lo}–${spec.hi}` : "";
@@ -144,8 +158,10 @@ export function renderLift(root, ctx) {
   root.addEventListener("click", e => {
     const b = e.target.closest("button"); if (!b) return;
     if ("discard" in b.dataset) return ctx.discardDraft();
-    if (b.dataset.session) {
-      L.session = b.dataset.session;
+    if (b.dataset.session || b.dataset.variant) {
+      const base = b.dataset.session || sessionKey(L.session);
+      const vol = b.dataset.variant ? b.dataset.variant === "Volume" : isVol(L.session);
+      L.session = vol && prog.sessions[base + vsuf] ? base + vsuf : base;
       L.exercises = rows.filter(r => r.sets.some(v => v != null && v !== ""));
       ctx.changed(); return ctx.rerender();
     }

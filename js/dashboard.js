@@ -312,7 +312,7 @@ export function renderDashboard(C0, data){
   {
     const e1 = (w,r) => w * (1 + r/30);
     const byEx = {};
-    lifts.filter(l => l.set_type !== "drop" && l.w > 0).forEach(l => {
+    lifts.filter(l => l.set_type !== "drop" && l.w > 0 && !/volume/i.test(l.session || "")).forEach(l => {
       (byEx[l.exercise] ||= {}); const s = byEx[l.exercise];
       const v = e1(l.w, l.reps);
       if(!s[l.date] || v > s[l.date].v) s[l.date] = {v, w:l.w, r:l.reps, d:l.d};
@@ -321,7 +321,7 @@ export function renderDashboard(C0, data){
     const exs = Object.keys(byEx).filter(k=>Object.keys(byEx[k]).length>=1)
       .sort((a,b)=>(order.indexOf(a)+99*(order.indexOf(a)<0))-(order.indexOf(b)+99*(order.indexOf(b)<0)));
     const card = html(`<section class="card"><h2>Strength</h2>
-      <p class="sub">Best set per session as an estimated 1-rep max. Up and to the right while cutting means muscle is being kept.</p>
+      <p class="sub">Best set per heavy session as an estimated 1-rep max (Volume days left out). Up and to the right while cutting means muscle is being kept.</p>
       <div class="lifts" id="lifts"></div></section>`);
     C.appendChild(card);
     const grid = card.querySelector("#lifts");

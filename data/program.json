@@ -202,6 +202,193 @@
         "drop": true,
         "note": "AMRAP, then drop to 15"
       }
+    ],
+    "Lower · Volume": [
+      {
+        "name": "Barbell Back Squat",
+        "sets": 3,
+        "lo": 15,
+        "hi": 20,
+        "inc": 10,
+        "start": 125,
+        "note": "2 min rest. Stop 1–2 reps shy of failure."
+      },
+      {
+        "name": "RDL",
+        "sets": 3,
+        "lo": 15,
+        "hi": 20,
+        "inc": 10,
+        "start": 115
+      },
+      {
+        "name": "Leg Press",
+        "sets": 2,
+        "lo": 20,
+        "hi": 30,
+        "inc": 20,
+        "start": 150
+      },
+      {
+        "name": "Leg Curl",
+        "sets": 3,
+        "lo": 20,
+        "hi": 25,
+        "inc": 10,
+        "start": 90
+      },
+      {
+        "name": "Leg Extension",
+        "sets": 2,
+        "lo": 20,
+        "hi": 25,
+        "inc": 10,
+        "start": 60,
+        "note": "First cut if knees complain."
+      },
+      {
+        "name": "Ab Wheel",
+        "sets": 3,
+        "lo": 12,
+        "hi": 15,
+        "inc": 0,
+        "start": 0,
+        "bw": true
+      },
+      {
+        "name": "Lateral Raise Finisher",
+        "sets": 3,
+        "lo": 20,
+        "hi": 30,
+        "inc": 5,
+        "start": 15,
+        "db": true
+      }
+    ],
+    "Upper A · Volume": [
+      {
+        "name": "Incline DB Press",
+        "sets": 3,
+        "lo": 15,
+        "hi": 20,
+        "inc": 5,
+        "start": 35,
+        "db": true
+      },
+      {
+        "name": "Machine OHP",
+        "sets": 3,
+        "lo": 15,
+        "hi": 20,
+        "inc": 10,
+        "start": 80
+      },
+      {
+        "name": "Lat Pulldown",
+        "sets": 3,
+        "lo": 15,
+        "hi": 20,
+        "inc": 10,
+        "start": 75
+      },
+      {
+        "name": "Cable Lateral Raise",
+        "sets": 3,
+        "lo": 20,
+        "hi": 25,
+        "inc": 5,
+        "start": 15
+      },
+      {
+        "name": "Overhead Cable Tricep Ext",
+        "sets": 3,
+        "lo": 20,
+        "hi": 25,
+        "inc": 5,
+        "start": 55,
+        "ss": "A"
+      },
+      {
+        "name": "Incline DB Curl",
+        "sets": 3,
+        "lo": 15,
+        "hi": 20,
+        "inc": 5,
+        "start": 15,
+        "ss": "A",
+        "db": true
+      },
+      {
+        "name": "Face Pull",
+        "sets": 2,
+        "lo": 20,
+        "hi": 25,
+        "inc": 5,
+        "start": 25
+      }
+    ],
+    "Upper B · Volume": [
+      {
+        "name": "Machine Bench Press",
+        "sets": 3,
+        "lo": 15,
+        "hi": 20,
+        "inc": 10,
+        "start": 120
+      },
+      {
+        "name": "Seated Cable Row",
+        "sets": 3,
+        "lo": 15,
+        "hi": 20,
+        "inc": 5,
+        "start": 80
+      },
+      {
+        "name": "Straight-Arm Pulldown",
+        "sets": 3,
+        "lo": 20,
+        "hi": 25,
+        "inc": 10,
+        "start": 70
+      },
+      {
+        "name": "DB Lateral Raise",
+        "sets": 3,
+        "lo": 20,
+        "hi": 30,
+        "inc": 5,
+        "start": 15,
+        "db": true
+      },
+      {
+        "name": "Tricep Pushdown",
+        "sets": 3,
+        "lo": 20,
+        "hi": 25,
+        "inc": 10,
+        "start": 75,
+        "ss": "B"
+      },
+      {
+        "name": "Hammer Curl",
+        "sets": 3,
+        "lo": 15,
+        "hi": 20,
+        "inc": 5,
+        "start": 25,
+        "ss": "B",
+        "db": true
+      },
+      {
+        "name": "Concentration Curl",
+        "sets": 2,
+        "lo": 15,
+        "hi": 20,
+        "inc": 5,
+        "start": 15,
+        "db": true
+      }
     ]
   },
   "aliases": {
@@ -231,5 +418,6 @@
   "timezone": "America/New_York",
   "foodChat": "de000f87-7594-4934-943c-82db3e2da54a",
   "stepsGoal": 15000,
-  "phase": "100-day"
+  "phase": "100-day",
+  "volumeSuffix": " · Volume"
 }
