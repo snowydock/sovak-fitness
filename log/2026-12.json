@@ -409,7 +409,19 @@
         "fiber": 44,
         "sodium": 1570
       },
-      "updated": "2026-12-16T13:31:04.890Z"
+      "lift": {
+        "session": "Lower · Volume",
+        "exercises": [
+          {
+            "name": "Barbell Back Squat",
+            "weight": 125,
+            "sets": [
+              15
+            ]
+          }
+        ]
+      },
+      "updated": "2026-12-16T16:17:15.608Z"
     }
   }
 }
