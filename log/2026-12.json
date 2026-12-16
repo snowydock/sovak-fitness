@@ -115,8 +115,9 @@
         "bf": 22.7
       },
       "notes": "100-day Day 1 starting line. First morning home after long-haul travel from Bangkok; weight likely inflated by water/sodium. Hume 22.7%.",
-      "updated": "2026-12-15T12:55:26Z",
-      "steps": 6920
+      "updated": "2026-12-16T12:17:14Z",
+      "steps": 6920,
+      "read": true
     },
     "2026-12-15": {
       "weight": 178.8,
@@ -261,8 +262,9 @@
         "fiber": 44,
         "sodium": 1570
       },
-      "updated": "2026-12-16T12:16:15Z",
-      "steps": 9313
+      "updated": "2026-12-16T12:17:14Z",
+      "steps": 9313,
+      "read": true
     },
     "2026-12-16": {
       "weight": 177.3,
