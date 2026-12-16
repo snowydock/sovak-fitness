@@ -272,21 +272,6 @@
         "source": "claude",
         "items": [
           {
-            "name": "Crystal Farms mozzarella string cheese",
-            "qty": "1 stick",
-            "amount": 1,
-            "unit": "serving",
-            "basis": "library",
-            "food_id": "string-cheese",
-            "meal": "Snacks",
-            "time": "8:30 AM",
-            "kcal": 70,
-            "protein": 6,
-            "carbs": 1,
-            "fat": 4.5,
-            "fiber": 0
-          },
-          {
             "name": "Overnight oats with blueberries (no flax)",
             "qty": "1 serving",
             "amount": 1,
@@ -417,14 +402,14 @@
             "fiber": 0
           }
         ],
-        "kcal": 2188,
-        "protein": 205,
-        "carbs": 198,
-        "fat": 75,
+        "kcal": 2118,
+        "protein": 199,
+        "carbs": 197,
+        "fat": 70,
         "fiber": 44,
         "sodium": 1570
       },
-      "updated": "2026-12-16T13:31:00.483Z"
+      "updated": "2026-12-16T13:31:04.890Z"
     }
   }
 }
