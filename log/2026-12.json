@@ -480,7 +480,133 @@
         "pain": "none",
         "hr": 145
       },
-      "updated": "2026-12-17T18:36:52.455Z"
+      "food": {
+        "source": "claude",
+        "items": [
+          {
+            "name": "Overnight oats with blueberries (no flax)",
+            "qty": "1 serving",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "tsk-overnight-oats",
+            "meal": "Breakfast",
+            "time": "2:42 PM",
+            "kcal": 413,
+            "protein": 34,
+            "carbs": 55,
+            "fat": 7,
+            "fiber": 7,
+            "sodium": 170
+          },
+          {
+            "time": "2:42 PM",
+            "meal": "Lunch",
+            "name": "Skillet hash: 85/15 turkey + canned potatoes",
+            "qty": "113 g turkey (raw), 270 g drained potatoes, 32 g salsa",
+            "kcal": 390,
+            "protein": 23,
+            "carbs": 39,
+            "fat": 18,
+            "fiber": 6,
+            "sodium": 1230,
+            "basis": "estimate"
+          },
+          {
+            "name": "Greek pasta bake",
+            "qty": "1 serving",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "tsk-greek-pasta-bake",
+            "meal": "Lunch",
+            "time": "2:42 PM",
+            "kcal": 440,
+            "protein": 28,
+            "carbs": 30,
+            "fat": 22
+          },
+          {
+            "time": "2:42 PM",
+            "meal": "Dinner",
+            "name": "Sheet-pan chicken fajitas (prep-ahead), no onion",
+            "qty": "1 serving",
+            "amount": 1,
+            "unit": "serving",
+            "kcal": 265,
+            "protein": 38,
+            "carbs": 11,
+            "fat": 7,
+            "basis": "library",
+            "food_id": "tsk-sheet-pan-chicken-fajitas-prep-ahead"
+          },
+          {
+            "time": "2:42 PM",
+            "meal": "Dinner",
+            "name": "Mission Carb Balance tortilla",
+            "qty": "2 tortillas",
+            "amount": 2,
+            "unit": "serving",
+            "kcal": 160,
+            "protein": 10,
+            "carbs": 38,
+            "fat": 7,
+            "fiber": 30,
+            "basis": "library",
+            "food_id": "carb-balance-tortilla"
+          },
+          {
+            "time": "2:42 PM",
+            "meal": "Snacks",
+            "name": "Happy Farms mozzarella string cheese (Aldi)",
+            "qty": "1 stick",
+            "kcal": 70,
+            "protein": 5,
+            "carbs": 1,
+            "fat": 5,
+            "fiber": 0,
+            "sodium": 170,
+            "basis": "official"
+          },
+          {
+            "name": "Nurri protein shake (chocolate)",
+            "qty": "1 can (11 fl oz)",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "nurri",
+            "meal": "Snacks",
+            "time": "2:42 PM",
+            "kcal": 150,
+            "protein": 30,
+            "carbs": 3,
+            "fat": 2.5,
+            "fiber": 1
+          },
+          {
+            "name": "Chobani Strawberries & Cream",
+            "qty": "1 cup",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "chobani-straw-cream",
+            "meal": "Snacks",
+            "time": "2:42 PM",
+            "kcal": 170,
+            "protein": 12,
+            "carbs": 20,
+            "fat": 4.5,
+            "fiber": 0
+          }
+        ],
+        "kcal": 2058,
+        "protein": 180,
+        "carbs": 197,
+        "fat": 73,
+        "fiber": 44,
+        "sodium": 1570
+      },
+      "updated": "2026-12-17T19:42:49.838Z"
     }
   }
 }
