@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower · Volume",
+        "session": "Lower \u00b7 Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A · Volume",
+        "session": "Upper A \u00b7 Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -583,16 +583,29 @@
             "carbs": 7.2,
             "fat": 0,
             "fiber": 0
+          },
+          {
+            "time": "4:48 PM",
+            "meal": "Dinner",
+            "name": "Sweetgreen custom bowl: roasted chicken, wild rice, romaine",
+            "qty": "1 bowl (romaine, wild rice, roasted chicken, chickpeas, tomatoes, cucumbers, cabbage, pesto vinaigrette, hot sauce)",
+            "kcal": 480,
+            "protein": 31,
+            "carbs": 48,
+            "fat": 15,
+            "fiber": 9,
+            "sodium": 1110,
+            "basis": "official"
           }
         ],
-        "kcal": 1693,
-        "protein": 151,
-        "carbs": 148,
-        "fat": 56,
-        "fiber": 14,
-        "sodium": 1570
+        "kcal": 2173,
+        "protein": 182,
+        "carbs": 196,
+        "fat": 71,
+        "fiber": 23,
+        "sodium": 2680
       },
-      "updated": "2026-12-17T21:41:31.244Z"
+      "updated": "2026-12-17T21:48:56Z"
     }
   }
 }
