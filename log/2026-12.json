@@ -528,35 +528,6 @@
           },
           {
             "time": "2:42 PM",
-            "meal": "Dinner",
-            "name": "Sheet-pan chicken fajitas (prep-ahead), no onion",
-            "qty": "1 serving",
-            "amount": 1,
-            "unit": "serving",
-            "kcal": 265,
-            "protein": 38,
-            "carbs": 11,
-            "fat": 7,
-            "basis": "library",
-            "food_id": "tsk-sheet-pan-chicken-fajitas-prep-ahead"
-          },
-          {
-            "time": "2:42 PM",
-            "meal": "Dinner",
-            "name": "Mission Carb Balance tortilla",
-            "qty": "2 tortillas",
-            "amount": 2,
-            "unit": "serving",
-            "kcal": 160,
-            "protein": 10,
-            "carbs": 38,
-            "fat": 7,
-            "fiber": 30,
-            "basis": "library",
-            "food_id": "carb-balance-tortilla"
-          },
-          {
-            "time": "2:42 PM",
             "meal": "Snacks",
             "name": "Happy Farms mozzarella string cheese (Aldi)",
             "qty": "1 stick",
@@ -599,14 +570,14 @@
             "fiber": 0
           }
         ],
-        "kcal": 2058,
-        "protein": 180,
-        "carbs": 197,
-        "fat": 73,
-        "fiber": 44,
+        "kcal": 1633,
+        "protein": 132,
+        "carbs": 148,
+        "fat": 59,
+        "fiber": 14,
         "sodium": 1570
       },
-      "updated": "2026-12-17T19:42:49.838Z"
+      "updated": "2026-12-17T19:42:54.430Z"
     }
   }
 }
