@@ -553,31 +553,16 @@
             "carbs": 3,
             "fat": 2.5,
             "fiber": 1
-          },
-          {
-            "name": "Chobani Strawberries & Cream",
-            "qty": "1 cup",
-            "amount": 1,
-            "unit": "serving",
-            "basis": "library",
-            "food_id": "chobani-straw-cream",
-            "meal": "Snacks",
-            "time": "2:42 PM",
-            "kcal": 170,
-            "protein": 12,
-            "carbs": 20,
-            "fat": 4.5,
-            "fiber": 0
           }
         ],
-        "kcal": 1633,
-        "protein": 132,
-        "carbs": 148,
-        "fat": 59,
+        "kcal": 1463,
+        "protein": 120,
+        "carbs": 128,
+        "fat": 55,
         "fiber": 14,
         "sodium": 1570
       },
-      "updated": "2026-12-17T19:42:54.430Z"
+      "updated": "2026-12-17T19:42:58.235Z"
     }
   }
 }
