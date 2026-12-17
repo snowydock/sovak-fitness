@@ -57,8 +57,7 @@
       "tue": 1.5,
       "sat": 2,
       "weekday": "cont",
-      "long": "cont",
-      "note": "Run/walk at your current ratio"
+      "long": "cont"
     },
     {
       "wk": 2,
