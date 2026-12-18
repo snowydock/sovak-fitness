@@ -746,10 +746,17 @@
               15,
               15
             ]
+          },
+          {
+            "name": "Straight-Arm Pulldown",
+            "weight": 60,
+            "sets": [
+              16
+            ]
           }
         ]
       },
-      "updated": "2026-12-18T20:41:51.302Z"
+      "updated": "2026-12-18T20:44:21.326Z"
     }
   }
 }
