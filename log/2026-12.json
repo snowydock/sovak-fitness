@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower · Volume",
+        "session": "Lower \u00b7 Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A · Volume",
+        "session": "Upper A \u00b7 Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -692,17 +692,41 @@
             "carbs": 20,
             "fat": 4.5,
             "fiber": 0
+          },
+          {
+            "meal": "Lunch",
+            "name": "Chicken & rice hash (homemade)",
+            "qty": "176 g raw chicken breast (6.2 oz), 100 g Bibigo rice, 80 g frozen green beans, cooking spray, sriracha",
+            "kcal": 380,
+            "protein": 44,
+            "carbs": 40,
+            "fat": 3,
+            "fiber": 3,
+            "sodium": 420,
+            "basis": "estimate"
+          },
+          {
+            "meal": "Dinner",
+            "name": "Chicken sausage sheet pan (homemade)",
+            "qty": "2 chicken sausage links (~170 g), 150 g fresh green beans, 80 g baby carrots, 1 tbsp Burman's BBQ sauce, cooking spray",
+            "kcal": 455,
+            "protein": 29,
+            "carbs": 34,
+            "fat": 22,
+            "fiber": 6,
+            "sodium": 1500,
+            "basis": "estimate"
           }
         ],
-        "kcal": 1363,
-        "protein": 121,
-        "carbs": 141,
-        "fat": 37,
-        "fiber": 16,
-        "sodium": 1750
+        "kcal": 2198,
+        "protein": 194,
+        "carbs": 215,
+        "fat": 62,
+        "fiber": 25,
+        "sodium": 3670
       },
       "weight": 176.8,
-      "updated": "2026-12-18T18:24:04.625Z"
+      "updated": "2026-12-18T20:19:35Z"
     }
   }
 }
