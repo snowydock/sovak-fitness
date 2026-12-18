@@ -1,8 +1,7 @@
 {
   "race": {
-    "name": "Cleveland Marathon",
-    "date": "2027-05-16",
-    "mi": 26.2
+    "name": "Run base · 100-day challenge ends",
+    "date": "2027-03-23"
   },
   "start": "2026-11-02",
   "days": {
@@ -13,38 +12,17 @@
   },
   "phases": [
     {
-      "name": "Base",
+      "name": "Marathon base (retired)",
       "weeks": [
         1,
         6
       ]
     },
     {
-      "name": "Build",
+      "name": "Run base",
       "weeks": [
         7,
-        11
-      ]
-    },
-    {
-      "name": "Marathon block",
-      "weeks": [
-        12,
-        19
-      ]
-    },
-    {
-      "name": "Peak",
-      "weeks": [
-        20,
-        25
-      ]
-    },
-    {
-      "name": "Taper",
-      "weeks": [
-        26,
-        28
+        21
       ]
     }
   ],
@@ -108,16 +86,14 @@
       "wk": 7,
       "tue": 2,
       "thu": 2,
-      "sat": 3.5,
       "weekday": "cont",
       "long": "cont",
-      "note": "Thursday runs start"
+      "note": "Marathon dropped 12/18; Saturday long run removed"
     },
     {
       "wk": 8,
-      "tue": 2.5,
-      "thu": 2,
-      "sat": 4,
+      "tue": 2,
+      "thu": 2.5,
       "weekday": "cont",
       "long": "cont",
       "note": "Christmas week"
@@ -126,85 +102,73 @@
       "wk": 9,
       "tue": 2.5,
       "thu": 2.5,
-      "sat": 4.5,
       "weekday": "cont",
       "long": "cont"
     },
     {
       "wk": 10,
-      "tue": 2,
-      "thu": 2,
-      "sat": 3.5,
+      "tue": 2.5,
+      "thu": 3,
       "weekday": "cont",
-      "long": "cont",
-      "cutback": true
+      "long": "cont"
     },
     {
       "wk": 11,
-      "tue": 3,
-      "thu": 2.5,
-      "sat": 5,
+      "tue": 2,
+      "thu": 2,
       "weekday": "cont",
       "long": "cont",
-      "note": "Weekday runs continuous by now"
+      "cutback": true,
+      "note": "Cutback"
     },
     {
       "wk": 12,
       "tue": 3,
       "thu": 3,
-      "sat": 6,
       "weekday": "cont",
-      "long": "cont",
-      "note": "Marathon block begins"
+      "long": "cont"
     },
     {
       "wk": 13,
       "tue": 3,
-      "thu": 3,
-      "sat": 7,
+      "thu": 3.5,
       "weekday": "cont",
       "long": "cont"
     },
     {
       "wk": 14,
       "tue": 3.5,
-      "thu": 3,
-      "sat": 8,
+      "thu": 3.5,
       "weekday": "cont",
-      "long": "cont",
-      "note": "Calories to maintenance; start fueling on long runs"
+      "long": "cont"
     },
     {
       "wk": 15,
-      "tue": 3,
-      "thu": 3,
-      "sat": 6,
+      "tue": 2.5,
+      "thu": 2.5,
       "weekday": "cont",
       "long": "cont",
-      "cutback": true
+      "cutback": true,
+      "note": "Cutback"
     },
     {
       "wk": 16,
-      "tue": 4,
-      "thu": 3,
-      "sat": 9,
+      "tue": 3.5,
+      "thu": 4,
       "weekday": "cont",
-      "long": "cont",
-      "note": "Lower moves to maintenance"
+      "long": "cont"
     },
     {
       "wk": 17,
       "tue": 4,
-      "thu": 3.5,
-      "sat": 10,
+      "thu": 4,
       "weekday": "cont",
       "long": "cont"
     },
     {
       "wk": 18,
       "tue": 4,
-      "thu": 4,
-      "sat": 11,
+      "thu": 4.5,
       "weekday": "cont",
       "long": "cont"
     },
@@ -212,88 +176,25 @@
       "wk": 19,
       "tue": 3,
       "thu": 3,
-      "sat": 8,
       "weekday": "cont",
       "long": "cont",
       "cutback": true,
-      "note": "Long run continuous by now"
+      "note": "Cutback"
     },
     {
       "wk": 20,
-      "tue": 4.5,
-      "thu": 4,
-      "sat": 13,
+      "tue": 4,
+      "thu": 4.5,
       "weekday": "cont",
-      "long": "cont",
-      "note": "Peak phase begins"
+      "long": "cont"
     },
     {
       "wk": 21,
-      "tue": 5,
-      "thu": 4,
-      "sat": 14,
-      "weekday": "cont",
-      "long": "cont"
-    },
-    {
-      "wk": 22,
-      "tue": 5,
-      "thu": 4,
-      "sat": 16,
-      "weekday": "cont",
-      "long": "cont"
-    },
-    {
-      "wk": 23,
-      "tue": 4,
-      "thu": 3,
-      "sat": 12,
+      "tue": 4.5,
+      "thu": 4.5,
       "weekday": "cont",
       "long": "cont",
-      "cutback": true
-    },
-    {
-      "wk": 24,
-      "tue": 5,
-      "thu": 4,
-      "sat": 17,
-      "weekday": "cont",
-      "long": "cont"
-    },
-    {
-      "wk": 25,
-      "tue": 5,
-      "thu": 4,
-      "sat": 18,
-      "weekday": "cont",
-      "long": "cont",
-      "note": "Peak week; cap the long run at about 4 hours"
-    },
-    {
-      "wk": 26,
-      "tue": 4,
-      "thu": 3,
-      "sat": 12,
-      "weekday": "cont",
-      "long": "cont",
-      "note": "Taper begins"
-    },
-    {
-      "wk": 27,
-      "tue": 4,
-      "thu": 3,
-      "sat": 8,
-      "weekday": "cont",
-      "long": "cont"
-    },
-    {
-      "wk": 28,
-      "tue": 3,
-      "thu": 2,
-      "sun": 26.2,
-      "weekday": "cont",
-      "long": "cont",
-      "note": "Race week. Saturday off"
+      "note": "Day 100 is Tue 3/23"
     }
   ]
 }

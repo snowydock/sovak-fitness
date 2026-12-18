@@ -1,6 +1,6 @@
 // Run tab: the Cleveland plan slotted onto the calendar, with each run logged against it.
-import { store, todayISO, addDays, parseISO, plannedOn, planWeek, planRuns, runHistory } from "./store.js?v=202612161428";
-import { h, esc, fmt, numOrNull, md, icon, dateNav } from "./ui.js?v=202612161428";
+import { store, todayISO, addDays, parseISO, plannedOn, planWeek, planRuns, runHistory } from "./store.js?v=202612181459";
+import { h, esc, fmt, numOrNull, md, icon, dateNav } from "./ui.js?v=202612181459";
 
 const EFFORT = [["easy", "Easy"], ["steady", "Steady"], ["hard", "Hard"], ["very_hard", "Very hard"]];
 const PAIN = [["none", "None"], ["niggle", "Niggle"], ["pain", "Pain"]];
@@ -44,7 +44,7 @@ export function renderRun(root, ctx) {
   const longest = Math.max(0, ...runs.filter(r => !r.skipped).map(r => r.mi || 0));
   root.appendChild(h(`<section class="card hero">
     <div class="label">${esc(m.race.name)} · ${parseISO(m.race.date).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}</div>
-    <div class="big num">${daysLeft > 0 ? fmt(daysLeft) : daysLeft === 0 ? "0" : "✓"}<small>${daysLeft > 0 ? "days to go" : daysLeft === 0 ? "race day" : "done"}</small></div>
+    <div class="big num">${daysLeft > 0 ? fmt(daysLeft) : daysLeft === 0 ? "0" : "✓"}<small>${daysLeft > 0 ? "days to go" : daysLeft === 0 ? "last day" : "done"}</small></div>
     <div class="delta">Week <b>${wk.wk}</b> of ${m.weeks.length} · ${esc(wk.phase)}${wk.cutback ? " · cutback" : ""}</div>
     <div class="m-row small"><span>This week</span><span class="num" style="margin-left:auto">${mi1(doneMi)} / ${mi1(wk.total)} mi</span></div>
     <div class="bar"><i style="width:${Math.min(100, wk.total ? doneMi / wk.total * 100 : 0)}%"></i></div>
@@ -113,7 +113,7 @@ export function renderRun(root, ctx) {
   }).join("");
   root.appendChild(h(`<section class="card"><details class="table"><summary>Full plan · 28 weeks</summary><div class="wrap"><table>
     <thead><tr><th>Week</th><th>Tue</th><th>Thu</th><th>Sat</th><th>Plan</th><th>Done</th></tr></thead><tbody>${rowsHtml}</tbody></table></div>
-    <p class="fine">? = optional. Week 28's long column is race Sunday. Missed a week? Repeat the last week you completed.</p></details></section>`));
+    <p class="fine">? = optional. Missed a week? Repeat the last week you completed.</p></details></section>`));
 
   /* ---------- events ---------- */
   root.addEventListener("input", e => {

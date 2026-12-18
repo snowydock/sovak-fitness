@@ -1,6 +1,6 @@
 // "Copy for Claude": a compact, paste-ready check-in for the monthly coaching chat.
-import { merged, liftHistory, targetsFor, addDays, parseISO, plannedOn, planWeek, runHistory } from "./store.js?v=202612161428";
-import { fmt, md } from "./ui.js?v=202612161428";
+import { merged, liftHistory, targetsFor, addDays, parseISO, plannedOn, planWeek, runHistory } from "./store.js?v=202612181459";
+import { fmt, md } from "./ui.js?v=202612181459";
 
 const DT = { normal: "Normal", light_social: "Light social", heavy_social: "Heavy social", travel: "Travel" };
 const n = v => (v == null || v === "" || isNaN(v) ? null : Number(v));
@@ -67,7 +67,7 @@ export function buildSummary(date, day, { dirty = false } = {}) {
     L.push(`Lift: ${day.lift.session || "Other"}`, ...lines);
   } else L.push("Lift: none");
 
-  // Run (vs the marathon plan)
+  // Run (vs the run plan)
   const plan = plannedOn(date), r = day.run || {};
   const pc = (mi, sec) => { if (!(mi > 0 && sec > 0)) return ""; const s = Math.round(sec / mi); return ` (${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}/mi)`; };
   const tm = sec => { if (!sec) return ""; const s = Math.round(sec); const hh = Math.floor(s / 3600), mm = Math.floor(s % 3600 / 60), ss = s % 60; return ` in ${hh ? hh + ":" + String(mm).padStart(2, "0") : mm}:${String(ss).padStart(2, "0")}`; };
@@ -108,7 +108,7 @@ export function buildSummary(date, day, { dirty = false } = {}) {
   const pw = planWeek(date);
   if (pw) {
     const ran = runHistory().filter(x => x.date >= pw.mon && x.date < date && !x.skipped).reduce((s, x) => s + (x.mi || 0), 0) + (r.skipped ? 0 : (r.mi || 0));
-    parts.push(`run ${fmt(ran, 1)}/${fmt(pw.total, 1)} mi (marathon wk ${pw.wk})`);
+    parts.push(`run ${fmt(ran, 1)}/${fmt(pw.total, 1)} mi (run wk ${pw.wk})`);
   }
   const soc = wr.filter(r => /social/.test(r.dt || "")).length;
   if (soc) parts.push(`${soc} social`);
