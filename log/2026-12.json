@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower · Volume",
+        "session": "Lower \u00b7 Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A · Volume",
+        "session": "Upper A \u00b7 Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -707,27 +707,27 @@
           },
           {
             "meal": "Dinner",
-            "name": "Chicken sausage sheet pan (homemade)",
-            "qty": "2 chicken sausage links (~170 g), 150 g fresh green beans, 80 g baby carrots, 1 tbsp Burman's BBQ sauce, cooking spray",
-            "kcal": 455,
-            "protein": 29,
-            "carbs": 34,
-            "fat": 22,
+            "name": "Kirkland parmesan & cracked black pepper chicken sausage skillet (homemade)",
+            "qty": "2 Kirkland Parmesan & Cracked Black Pepper chicken sausage links (152 g), 150 g fresh green beans, 80 g baby carrots, 1 tbsp Burman's BBQ sauce, cooking spray",
+            "kcal": 415,
+            "protein": 31,
+            "carbs": 28,
+            "fat": 20,
             "fiber": 6,
-            "sodium": 1500,
+            "sodium": 1490,
             "basis": "estimate"
           }
         ],
-        "kcal": 2198,
-        "protein": 194,
-        "carbs": 215,
-        "fat": 62,
+        "kcal": 2158,
+        "protein": 196,
+        "carbs": 209,
+        "fat": 60,
         "fiber": 25,
-        "sodium": 3670
+        "sodium": 3660
       },
       "weight": 176.8,
       "lift": {
-        "session": "Upper B · Volume",
+        "session": "Upper B \u00b7 Volume",
         "exercises": [
           {
             "name": "Machine Bench Press",
@@ -773,7 +773,7 @@
           }
         ]
       },
-      "updated": "2026-12-18T21:00:31.247Z"
+      "updated": "2026-12-18T23:52:23Z"
     }
   }
 }
