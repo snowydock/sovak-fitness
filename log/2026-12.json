@@ -614,24 +614,24 @@
           {
             "meal": "Lunch",
             "name": "Korean turkey rice bowl (homemade)",
-            "qty": "1 of 2 servings (batch: 10.5 oz raw 85/15 turkey, 1 Bibigo white rice bowl, 1 cup edamame, 2 cups frozen stir-fry veg, gochujang-soy-honey sauce)",
-            "kcal": 630,
+            "qty": "1 of 2 servings (batch: 10.5 oz raw 85/15 turkey browned and drained, 1 Bibigo white rice bowl, 1 cup edamame, 2 cups frozen stir-fry veg, gochujang-soy-honey sauce)",
+            "kcal": 560,
             "protein": 40,
             "carbs": 62,
-            "fat": 26,
+            "fat": 18,
             "fiber": 8,
             "sodium": 1410,
             "basis": "estimate"
           }
         ],
-        "kcal": 630,
+        "kcal": 560,
         "protein": 40,
         "carbs": 62,
-        "fat": 26,
+        "fat": 18,
         "fiber": 8,
         "sodium": 1410
       },
-      "updated": "2026-12-18T00:37:49Z"
+      "updated": "2026-12-18T00:39:44Z"
     }
   }
 }
