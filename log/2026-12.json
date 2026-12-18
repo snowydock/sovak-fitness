@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower \u00b7 Volume",
+        "session": "Lower · Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A \u00b7 Volume",
+        "session": "Upper A · Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -468,6 +468,15 @@
               20,
               17,
               15
+            ]
+          },
+          {
+            "name": "Cable Lateral Raise",
+            "weight": 15,
+            "sets": [
+              25,
+              25,
+              25
             ]
           }
         ]
@@ -605,7 +614,7 @@
         "fiber": 23,
         "sodium": 2680
       },
-      "updated": "2026-12-17T21:48:56Z"
+      "updated": "2026-12-18T01:11:03.941Z"
     },
     "2026-12-18": {
       "food": {
