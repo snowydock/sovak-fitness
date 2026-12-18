@@ -760,12 +760,13 @@
             "name": "DB Lateral Raise",
             "weight": 15,
             "sets": [
+              20,
               20
             ]
           }
         ]
       },
-      "updated": "2026-12-18T20:52:47.588Z"
+      "updated": "2026-12-18T20:56:19.702Z"
     }
   }
 }
