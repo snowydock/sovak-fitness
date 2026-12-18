@@ -606,6 +606,32 @@
         "sodium": 2680
       },
       "updated": "2026-12-17T21:48:56Z"
+    },
+    "2026-12-18": {
+      "food": {
+        "source": "claude",
+        "items": [
+          {
+            "meal": "Lunch",
+            "name": "Korean turkey rice bowl (homemade)",
+            "qty": "1 of 2 servings (batch: 10.5 oz raw 85/15 turkey, 1 Bibigo white rice bowl, 1 cup edamame, 2 cups frozen stir-fry veg, gochujang-soy-honey sauce)",
+            "kcal": 630,
+            "protein": 40,
+            "carbs": 62,
+            "fat": 26,
+            "fiber": 8,
+            "sodium": 1410,
+            "basis": "estimate"
+          }
+        ],
+        "kcal": 630,
+        "protein": 40,
+        "carbs": 62,
+        "fat": 26,
+        "fiber": 8,
+        "sodium": 1410
+      },
+      "updated": "2026-12-18T00:37:49Z"
     }
   }
 }
