@@ -50,7 +50,7 @@ export function renderRun(root, ctx) {
     <div class="bar"><i style="width:${Math.min(100, wk.total ? doneMi / wk.total * 100 : 0)}%"></i></div>
     <div class="tiles">
       <div class="tile"><div class="k">Logged</div><div class="v num">${mi1(totalMi)}<small>mi</small></div><div class="n">${(n => `${n} run${n === 1 ? "" : "s"}`)(runs.filter(r => !r.skipped).length)}</div></div>
-      <div class="tile"><div class="k">Longest</div><div class="v num">${mi1(longest)}<small>mi</small></div><div class="n">Peak plan: 18</div></div>
+      <div class="tile"><div class="k">Longest</div><div class="v num">${mi1(longest)}<small>mi</small></div><div class="n">Peak plan: ${mi1(Math.max(0, ...planRuns().map(p => p.mi)))}</div></div>
     </div>
   </section>`));
 
@@ -58,7 +58,7 @@ export function renderRun(root, ctx) {
   const r = state.day.run ||= {};
   const planLine = plan
     ? `<div class="runplan"><span class="rk ${plan.kind}">${KIND[plan.kind]}</span><b class="num">${mi1(plan.mi)} mi</b>${plan.optional ? `<span class="tag">optional</span>` : ""}<small>${esc(m.modes[plan.mode] || "")}</small></div>`
-    : `<p class="sub">No run planned ${date === today ? "today" : "this day"}. ${({ 1: "Monday is Lower day.", 3: "Wednesday is Upper A.", 5: "Friday is Upper B.", 0: "Sunday is rest." })[parseISO(date).getDay()] || ""} Log one anyway if you ran.</p>`;
+    : `<p class="sub">No run planned ${date === today ? "today" : "this day"}. ${({ 5: "Friday is Upper A.", 6: "Saturday is Lower.", 0: "Sunday is Upper B." })[parseISO(date).getDay()] || ""} Log one anyway if you ran.</p>`;
   const card = h(`<section class="card form">
     <div class="row between"><h2>${plan ? `${DAYN[plan.day]} · week ${plan.wk}` : "Run"}</h2>${r.skipped ? `<span class="tag">Skipped</span>` : cur ? `<span class="tag">Logged</span>` : ""}</div>
     ${planLine}
