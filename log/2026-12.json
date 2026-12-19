@@ -679,21 +679,6 @@
             "fiber": 1
           },
           {
-            "name": "Chobani Strawberries & Cream",
-            "qty": "1 cup",
-            "amount": 1,
-            "unit": "serving",
-            "basis": "library",
-            "food_id": "chobani-straw-cream",
-            "meal": "Snacks",
-            "time": "1:24 PM",
-            "kcal": 170,
-            "protein": 12,
-            "carbs": 20,
-            "fat": 4.5,
-            "fiber": 0
-          },
-          {
             "meal": "Lunch",
             "name": "Chicken & rice hash (homemade)",
             "qty": "176 g raw chicken breast (6.2 oz), 100 g Bibigo rice, 80 g frozen green beans, cooking spray, sriracha",
@@ -718,10 +703,10 @@
             "basis": "estimate"
           }
         ],
-        "kcal": 2195,
-        "protein": 204,
-        "carbs": 213,
-        "fat": 61,
+        "kcal": 2025,
+        "protein": 192,
+        "carbs": 193,
+        "fat": 57,
         "fiber": 27,
         "sodium": 3620
       },
@@ -780,7 +765,7 @@
           }
         ]
       },
-      "updated": "2026-12-18T23:56:50.630Z"
+      "updated": "2026-12-19T00:01:17.519Z"
     }
   }
 }
