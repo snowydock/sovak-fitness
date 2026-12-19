@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower · Volume",
+        "session": "Lower \u00b7 Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A · Volume",
+        "session": "Upper A \u00b7 Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -725,7 +725,7 @@
       },
       "weight": 176.8,
       "lift": {
-        "session": "Upper B · Volume",
+        "session": "Upper B \u00b7 Volume",
         "exercises": [
           {
             "name": "Machine Bench Press",
@@ -784,7 +784,7 @@
     },
     "2026-12-19": {
       "weight": 176.8,
-      "updated": "2026-12-19T13:42:42.604Z",
+      "updated": "2026-12-19T15:49:43Z",
       "food": {
         "source": "claude",
         "items": [
@@ -800,12 +800,22 @@
             "fiber": 1,
             "sodium": 444,
             "basis": "estimate"
+          },
+          {
+            "meal": "Lunch",
+            "name": "Sweetgreen Kale Caesar + pickled onions",
+            "qty": "1 bowl (roasted chicken, kale, romaine, garlic breadcrumbs, parmesan crisps, shaved parmesan, caesar dressing, lemon squeeze) + pickled onions",
+            "kcal": 555,
+            "protein": 41,
+            "carbs": 21,
+            "fat": 35,
+            "basis": "chain"
           }
         ],
-        "kcal": 386,
-        "protein": 24,
-        "carbs": 26,
-        "fat": 20,
+        "kcal": 941,
+        "protein": 65,
+        "carbs": 47,
+        "fat": 55,
         "fiber": 1,
         "sodium": 444
       }
