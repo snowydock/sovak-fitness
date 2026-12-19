@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower · Volume",
+        "session": "Lower \u00b7 Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A · Volume",
+        "session": "Upper A \u00b7 Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -701,18 +701,31 @@
             "fiber": 8,
             "sodium": 1130,
             "basis": "estimate"
+          },
+          {
+            "time": "10:13 PM",
+            "meal": "Snacks",
+            "name": "Greek yogurt with Drizzilicious peppermint mini rice cakes",
+            "qty": "100 g plain nonfat Greek yogurt, 21 g Drizzilicious Peppermint mini rice cakes (~21 pieces)",
+            "kcal": 149,
+            "protein": 10,
+            "carbs": 19,
+            "fat": 4,
+            "fiber": 0,
+            "sodium": 96,
+            "basis": "estimate"
           }
         ],
-        "kcal": 1950,
-        "protein": 185,
-        "carbs": 192,
-        "fat": 52,
+        "kcal": 2099,
+        "protein": 195,
+        "carbs": 211,
+        "fat": 56,
         "fiber": 27,
-        "sodium": 3300
+        "sodium": 3396
       },
       "weight": 176.8,
       "lift": {
-        "session": "Upper B · Volume",
+        "session": "Upper B \u00b7 Volume",
         "exercises": [
           {
             "name": "Machine Bench Press",
@@ -765,7 +778,7 @@
           }
         ]
       },
-      "updated": "2026-12-19T00:03:37.460Z"
+      "updated": "2026-12-19T03:13:29Z"
     }
   }
 }
