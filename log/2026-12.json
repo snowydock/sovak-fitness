@@ -841,25 +841,25 @@
           {
             "time": "5:36 PM",
             "meal": "Dinner",
-            "name": "Chicken sausage & provolone sourdough melt + steamed green beans (homemade)",
-            "qty": "1 melt (1.5 links, 1 slice sourdough, 1 slice provolone) + 150 g green beans",
-            "kcal": 460,
-            "protein": 33,
-            "carbs": 34,
+            "name": "Chicken sausage & provolone sourdough melt (homemade)",
+            "qty": "1 melt (1.5 links, 1 slice sourdough, 1 slice provolone)",
+            "kcal": 420,
+            "protein": 31,
+            "carbs": 25,
             "fat": 21,
-            "fiber": 5,
-            "sodium": 1390,
+            "fiber": 1,
+            "sodium": 1385,
             "basis": "estimate"
           }
         ],
-        "kcal": 1771,
-        "protein": 138,
-        "carbs": 130,
+        "kcal": 1731,
+        "protein": 136,
+        "carbs": 121,
         "fat": 80,
-        "fiber": 10,
-        "sodium": 1929
+        "fiber": 6,
+        "sodium": 1924
       },
-      "updated": "2026-12-19T22:36:26Z"
+      "updated": "2026-12-19T22:37:29Z"
     }
   }
 }
