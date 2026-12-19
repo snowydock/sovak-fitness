@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower · Volume",
+        "session": "Lower \u00b7 Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A · Volume",
+        "session": "Upper A \u00b7 Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -725,7 +725,7 @@
       },
       "weight": 176.8,
       "lift": {
-        "session": "Upper B · Volume",
+        "session": "Upper B \u00b7 Volume",
         "exercises": [
           {
             "name": "Machine Bench Press",
@@ -784,7 +784,31 @@
     },
     "2026-12-19": {
       "weight": 176.8,
-      "updated": "2026-12-19T12:42:25Z"
+      "updated": "2026-12-19T12:49:43Z",
+      "food": {
+        "source": "claude",
+        "items": [
+          {
+            "time": "7:49 AM",
+            "meal": "Breakfast",
+            "name": "Scrambled eggs, sourdough toast & Greek yogurt",
+            "qty": "3 large eggs scrambled in 1 tsp olive oil (half of 2 tsp for a 2-serving pan), 45 g sourdough toast, 100 g plain nonfat Greek yogurt",
+            "kcal": 446,
+            "protein": 34,
+            "carbs": 30,
+            "fat": 20,
+            "fiber": 1,
+            "sodium": 480,
+            "basis": "estimate"
+          }
+        ],
+        "kcal": 446,
+        "protein": 34,
+        "carbs": 30,
+        "fat": 20,
+        "fiber": 1,
+        "sodium": 480
+      }
     }
   }
 }
