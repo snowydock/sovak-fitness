@@ -808,7 +808,9 @@
             "protein": 41,
             "carbs": 21,
             "fat": 35,
-            "basis": "chain"
+            "basis": "chain",
+            "fiber": 7,
+            "sodium": 1500
           },
           {
             "name": "Nurri protein shake (chocolate)",
@@ -856,10 +858,10 @@
         "protein": 136,
         "carbs": 121,
         "fat": 80,
-        "fiber": 6,
-        "sodium": 1924
+        "fiber": 13,
+        "sodium": 3424
       },
-      "updated": "2026-12-19T22:37:29Z"
+      "updated": "2026-12-19T22:39:30Z"
     }
   }
 }
