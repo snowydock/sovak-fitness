@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower \u00b7 Volume",
+        "session": "Lower · Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A \u00b7 Volume",
+        "session": "Upper A · Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -693,13 +693,13 @@
           {
             "meal": "Dinner",
             "name": "Kirkland parmesan & cracked black pepper chicken sausage skillet (homemade)",
-            "qty": "114 g Kirkland Parmesan & Cracked Black Pepper chicken sausage (half of 228 g cooked for two), 200 g fresh green beans, 227 g sliced white mushrooms, 1 tbsp Burman's BBQ sauce, cooking spray",
-            "kcal": 377,
-            "protein": 32,
-            "carbs": 31,
+            "qty": "114 g Kirkland Parmesan & Cracked Black Pepper chicken sausage, 100 g fresh green beans, 114 g sliced white mushrooms (half of a 2-serving pan: 228 g sausage, 200 g green beans, 227 g mushrooms), 1 tbsp Burman's BBQ sauce, cooking spray",
+            "kcal": 321,
+            "protein": 26,
+            "carbs": 21,
             "fat": 16,
-            "fiber": 8,
-            "sodium": 1130,
+            "fiber": 4,
+            "sodium": 1120,
             "basis": "estimate"
           },
           {
@@ -716,16 +716,16 @@
             "basis": "estimate"
           }
         ],
-        "kcal": 2099,
-        "protein": 195,
-        "carbs": 211,
+        "kcal": 2043,
+        "protein": 189,
+        "carbs": 201,
         "fat": 56,
-        "fiber": 27,
-        "sodium": 3396
+        "fiber": 23,
+        "sodium": 3386
       },
       "weight": 176.8,
       "lift": {
-        "session": "Upper B \u00b7 Volume",
+        "session": "Upper B · Volume",
         "exercises": [
           {
             "name": "Machine Bench Press",
@@ -778,7 +778,7 @@
           }
         ]
       },
-      "updated": "2026-12-19T03:13:29Z"
+      "updated": "2026-12-19T12:40:40.911Z"
     }
   }
 }
