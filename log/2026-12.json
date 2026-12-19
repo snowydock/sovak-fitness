@@ -693,22 +693,22 @@
           {
             "meal": "Dinner",
             "name": "Kirkland parmesan & cracked black pepper chicken sausage skillet (homemade)",
-            "qty": "2 Kirkland Parmesan & Cracked Black Pepper chicken sausage links (152 g), 200 g fresh green beans, 227 g sliced white mushrooms, 1 tbsp Burman's BBQ sauce, cooking spray",
-            "kcal": 452,
-            "protein": 39,
-            "carbs": 32,
-            "fat": 21,
+            "qty": "114 g Kirkland Parmesan & Cracked Black Pepper chicken sausage (half of 228 g cooked for two), 200 g fresh green beans, 227 g sliced white mushrooms, 1 tbsp Burman's BBQ sauce, cooking spray",
+            "kcal": 377,
+            "protein": 32,
+            "carbs": 31,
+            "fat": 16,
             "fiber": 8,
-            "sodium": 1450,
+            "sodium": 1130,
             "basis": "estimate"
           }
         ],
-        "kcal": 2025,
-        "protein": 192,
-        "carbs": 193,
-        "fat": 57,
+        "kcal": 1950,
+        "protein": 185,
+        "carbs": 192,
+        "fat": 52,
         "fiber": 27,
-        "sodium": 3620
+        "sodium": 3300
       },
       "weight": 176.8,
       "lift": {
@@ -765,7 +765,7 @@
           }
         ]
       },
-      "updated": "2026-12-19T00:01:17.519Z"
+      "updated": "2026-12-19T00:03:37.460Z"
     }
   }
 }
