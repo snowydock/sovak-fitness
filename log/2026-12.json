@@ -968,7 +968,8 @@
             "fat": 17,
             "fiber": 3,
             "sodium": 1210,
-            "basis": "estimate"
+            "basis": "estimate",
+            "meal": "Lunch"
           },
           {
             "time": "1:37 PM",
