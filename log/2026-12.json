@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower · Volume",
+        "session": "Lower \u00b7 Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A · Volume",
+        "session": "Upper A \u00b7 Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -725,7 +725,7 @@
       },
       "weight": 176.8,
       "lift": {
-        "session": "Upper B · Volume",
+        "session": "Upper B \u00b7 Volume",
         "exercises": [
           {
             "name": "Machine Bench Press",
@@ -957,16 +957,41 @@
             "carbs": 20,
             "fat": 4.5,
             "fiber": 0
+          },
+          {
+            "time": "6:21 PM",
+            "name": "Rotisserie chicken breast (~230 g) + 1/2 Fresh Express Southwest chopped kit",
+            "qty": "1 serving",
+            "kcal": 530,
+            "protein": 77,
+            "carbs": 14,
+            "fat": 17,
+            "fiber": 3,
+            "sodium": 1210,
+            "basis": "estimate"
+          },
+          {
+            "time": "6:21 PM",
+            "meal": "Snacks",
+            "name": "Rotisserie chicken skin (~40 g)",
+            "qty": "~40 g",
+            "kcal": 180,
+            "protein": 8,
+            "carbs": 0,
+            "fat": 16,
+            "fiber": 0,
+            "sodium": 300,
+            "basis": "estimate"
           }
         ],
-        "kcal": 733,
-        "protein": 76,
-        "carbs": 78,
-        "fat": 14,
-        "fiber": 8,
-        "sodium": 170
+        "kcal": 1443,
+        "protein": 161,
+        "carbs": 92,
+        "fat": 47,
+        "fiber": 11,
+        "sodium": 1680
       },
-      "updated": "2026-12-20T15:34:30.950Z"
+      "updated": "2026-12-20T18:37:39Z"
     }
   }
 }
