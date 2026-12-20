@@ -927,16 +927,46 @@
             "fat": 7,
             "fiber": 7,
             "sodium": 170
+          },
+          {
+            "name": "Nurri protein shake (chocolate)",
+            "qty": "1 can (11 fl oz)",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "nurri",
+            "meal": "Snacks",
+            "time": "10:34 AM",
+            "kcal": 150,
+            "protein": 30,
+            "carbs": 3,
+            "fat": 2.5,
+            "fiber": 1
+          },
+          {
+            "name": "Chobani Strawberries & Cream",
+            "qty": "1 cup",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "chobani-straw-cream",
+            "meal": "Snacks",
+            "time": "10:34 AM",
+            "kcal": 170,
+            "protein": 12,
+            "carbs": 20,
+            "fat": 4.5,
+            "fiber": 0
           }
         ],
-        "kcal": 413,
-        "protein": 34,
-        "carbs": 55,
-        "fat": 7,
-        "fiber": 7,
+        "kcal": 733,
+        "protein": 76,
+        "carbs": 78,
+        "fat": 14,
+        "fiber": 8,
         "sodium": 170
       },
-      "updated": "2026-12-20T15:34:21.309Z"
+      "updated": "2026-12-20T15:34:30.950Z"
     }
   }
 }
