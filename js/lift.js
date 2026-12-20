@@ -1,6 +1,6 @@
-import { store, liftHistory, todayISO, getDay } from "./store.js?v=202612181459";
-import { h, esc, fmt, numOrNull, md, icon, dateNav } from "./ui.js?v=202612181459";
-import { parseNotes } from "./parsers.js?v=202612181459";
+import { store, liftHistory, todayISO, getDay } from "./store.js?v=202612201628";
+import { h, esc, fmt, numOrNull, md, icon, dateNav } from "./ui.js?v=202612201628";
+import { parseNotes } from "./parsers.js?v=202612201628";
 
 function sessionKey(name = "") {
   if (/upper\s*a/i.test(name)) return "Upper A";
@@ -40,6 +40,12 @@ function targetFor(spec, last) {
   if (spec?.bw) return { w: 0, why: "Bodyweight", dir: "same" };
   if (!last) return { w: spec?.start ?? null, why: spec?.start ? "Starting weight" : "", dir: "start" };
   if (!spec) return { w: last.w, why: "Match last time", dir: "same" };
+  // Drop-back rule: any logged set under the bottom of the range means the weight is ahead of the reps.
+  if (last.w > 0 && last.reps.some(r => r > 0 && r < spec.lo)) {
+    const inc = spec.inc || 5;
+    const w = Math.max(inc, Math.floor((last.w * 0.9) / inc) * inc);
+    return { w, why: `A set fell under ${spec.lo} last time: drop ~10%`, dir: "down" };
+  }
   const full = last.reps.length >= spec.sets && last.reps.every(r => r >= spec.hi);
   if (full) {
     if (spec.db && last.w >= 50) return { w: 50, why: "DBs maxed: add reps or slow the lowering", dir: "same" };
@@ -107,7 +113,7 @@ export function renderLift(root, ctx) {
         <div class="ex-t"><b>${esc(ex.name)}</b>${spec?.ss ? `<span class="ss">SS ${spec.ss}</span>` : ""}<small>${range}${range ? " · " : ""}${lastTxt}</small></div>
         <span class="ex-check">${icon.check}</span>
       </header>
-      ${tg.why ? `<div class="target ${tg.dir}">${tg.dir === "up" ? "▲ " : ""}<b class="num">${spec?.bw ? "BW" : fmt(tg.w)}</b> · ${esc(tg.why)}</div>` : ""}
+      ${tg.why ? `<div class="target ${tg.dir}">${tg.dir === "up" ? "▲ " : tg.dir === "down" ? "▼ " : ""}<b class="num">${spec?.bw ? "BW" : fmt(tg.w)}</b> · ${esc(tg.why)}</div>` : ""}
       ${spec?.note ? `<div class="exnote">${esc(spec.note)}</div>` : ""}
       <div class="ex-row">
         ${spec?.bw ? "" : `<label class="wt"><input inputmode="decimal" data-f="weight" placeholder="${tg.w ?? "lb"}" value="${ex.weight ?? ""}" aria-label="${esc(ex.name)} weight"><em>lb</em></label>`}

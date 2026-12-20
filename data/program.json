@@ -211,7 +211,7 @@
         "hi": 20,
         "inc": 10,
         "start": 125,
-        "note": "2 min rest. Stop 1–2 reps shy of failure."
+        "note": "2 min rest. Through Jan 10: stop 2–3 reps shy of failure. After that, 1–2."
       },
       {
         "name": "RDL",
@@ -273,7 +273,8 @@
         "hi": 20,
         "inc": 5,
         "start": 35,
-        "db": true
+        "db": true,
+        "note": "Through Jan 10: stop 2–3 reps shy of failure. After that, 1–2."
       },
       {
         "name": "Machine OHP",
@@ -334,7 +335,8 @@
         "lo": 15,
         "hi": 20,
         "inc": 10,
-        "start": 120
+        "start": 120,
+        "note": "Through Jan 10: stop 2–3 reps shy of failure. After that, 1–2."
       },
       {
         "name": "Seated Cable Row",
