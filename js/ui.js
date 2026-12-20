@@ -1,5 +1,5 @@
 // Shared UI helpers.
-import { iso, parseISO, todayISO, addDays } from "./store.js?v=202612201628";
+import { iso, parseISO, todayISO, addDays } from "./store.js?v=202612202312";
 
 export const $ = (s, r = document) => r.querySelector(s);
 export const $$ = (s, r = document) => [...r.querySelectorAll(s)];

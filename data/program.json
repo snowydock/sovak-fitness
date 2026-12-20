@@ -7,6 +7,10 @@
     "fat": 65,
     "fiber": 30
   },
+  "maintenance": {
+    "kcal": 2750,
+    "note": "Calibrated 10/10/2026 from clean days (range 2,650–2,950). Trends page uses it when fewer than 90% of the last 28 days have food logged."
+  },
   "stepBonusThreshold": 10000,
   "rotation": [
     "Upper A",

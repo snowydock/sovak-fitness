@@ -87,8 +87,31 @@ export function renderDashboard(C0, data){
   const proteinHits = daily.filter(r => r.protein >= (r.pTarget ? r.pTarget - 10 : 170)).length;
   const stepHits = daily.filter(r => r.steps >= 10000).length;
   const sessions = new Set(lifts.map(l=>l.date)).size;
-  // maintenance: avg intake minus trend change converted to kcal
-  const maint = avg("kcal") - (dTrend / Math.max(1, daysBetween(first.d,last.d))) * 3500;
+  // Maintenance: avg intake minus trend change over the last 28 days, but only when at least
+  // 90% of those days have food logged. Unlogged days still move the scale while dropping out
+  // of the intake average, which drags the estimate low, so with gaps fall back to the
+  // calibrated number in program.json (maintenance.kcal).
+  const MAINT_WINDOW = 28, MAINT_MIN_LOGGED = 0.9;
+  const calibrated = num(data.program?.maintenance?.kcal);
+  const today0 = new Date(); today0.setHours(0,0,0,0);
+  const closed = daily.filter(r => r.d < today0); // today is still being logged
+  const wEnd = closed.length ? closed[closed.length-1].d : last.d;
+  const wStart = new Date(wEnd - (MAINT_WINDOW-1) * dayMs);
+  const win = closed.filter(r => r.d >= wStart && r.d <= wEnd);
+  const winLogged = win.filter(r => r.kcal != null);
+  let maint = calibrated, maintSource = "calibrated";
+  if (winLogged.length >= Math.ceil(MAINT_WINDOW * MAINT_MIN_LOGGED) && win.length > 1) {
+    const wAvg = winLogged.reduce((s,r)=>s+r.kcal,0) / winLogged.length;
+    const wTrend = win[win.length-1].trend - win[0].trend;
+    maint = wAvg - (wTrend / Math.max(1, daysBetween(win[0].d, win[win.length-1].d))) * 3500;
+    maintSource = "window";
+  } else if (maint == null) {
+    maint = avg("kcal") - (dTrend / Math.max(1, daysBetween(first.d,last.d))) * 3500;
+    maintSource = "all";
+  }
+  const maintNote = maintSource === "window" ? `last ${MAINT_WINDOW} days, trend + intake`
+    : maintSource === "calibrated" ? `calibrated · ${winLogged.length}/${MAINT_WINDOW} recent days logged`
+    : "from trend + intake, low confidence";
   const lastW = [...daily].reverse().find(r => r.weight != null);
   // Date labels under a daily chart: first, last and Mondays, skipping any that would collide.
   const dateTicks = (xf, gap = 40) => { const n = daily.length, placed = [0, n-1], cx = j => xf(j) + (j === 0 ? 14 : j === n-1 ? -14 : 0); daily.forEach((r,i) => { if (i > 0 && i < n-1 && r.d.getDay() === 1 && placed.every(j => Math.abs(cx(i) - cx(j)) >= gap)) placed.push(i); }); return new Set(placed); };
@@ -100,7 +123,7 @@ export function renderDashboard(C0, data){
       <div class="tile"><div class="k">Avg calories</div><div class="v num">${fmt(avg("kcal"))}</div><div class="n">per day, ${n} days</div></div>
       <div class="tile"><div class="k">Avg protein</div><div class="v num">${fmt(avg("protein"))}<small>g</small></div><div class="n num">on target ${proteinHits}/${n} days</div></div>
       <div class="tile"><div class="k">Avg steps</div><div class="v num">${fmt(avg("steps")/1000,1)}<small>k</small></div><div class="n num">10k+ on ${stepHits}/${n} days</div></div>
-      <div class="tile"><div class="k">Est. maintenance</div><div class="v num">~${fmt(Math.round(maint/50)*50)}</div><div class="n">${n<21?"low confidence, early data":"from trend + intake"}</div></div>
+      <div class="tile"><div class="k">Est. maintenance</div><div class="v num">~${fmt(Math.round(maint/50)*50)}</div><div class="n">${maintNote}</div></div>
     </div></section>`);
   C.appendChild(hero);
 
