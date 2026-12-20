@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower \u00b7 Volume",
+        "session": "Lower · Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A \u00b7 Volume",
+        "session": "Upper A · Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -725,7 +725,7 @@
       },
       "weight": 176.8,
       "lift": {
-        "session": "Upper B \u00b7 Volume",
+        "session": "Upper B · Volume",
         "exercises": [
           {
             "name": "Machine Bench Press",
@@ -852,16 +852,31 @@
             "fiber": 1,
             "sodium": 1385,
             "basis": "estimate"
+          },
+          {
+            "name": "Chobani Strawberries & Cream",
+            "qty": "1 cup",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "chobani-straw-cream",
+            "meal": "Snacks",
+            "time": "7:16 PM",
+            "kcal": 170,
+            "protein": 12,
+            "carbs": 20,
+            "fat": 4.5,
+            "fiber": 0
           }
         ],
-        "kcal": 1731,
-        "protein": 136,
-        "carbs": 121,
-        "fat": 80,
+        "kcal": 1901,
+        "protein": 148,
+        "carbs": 141,
+        "fat": 85,
         "fiber": 13,
         "sodium": 3424
       },
-      "updated": "2026-12-19T22:39:30Z"
+      "updated": "2026-12-20T00:16:40.270Z"
     }
   }
 }
