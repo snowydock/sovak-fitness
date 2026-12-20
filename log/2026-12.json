@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower \u00b7 Volume",
+        "session": "Lower · Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A \u00b7 Volume",
+        "session": "Upper A · Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -725,7 +725,7 @@
       },
       "weight": 176.8,
       "lift": {
-        "session": "Upper B \u00b7 Volume",
+        "session": "Upper B · Volume",
         "exercises": [
           {
             "name": "Machine Bench Press",
@@ -1009,16 +1009,31 @@
             "fiber": 7,
             "sodium": 990,
             "basis": "estimate"
+          },
+          {
+            "name": "Crystal Farms mozzarella string cheese",
+            "qty": "1 stick",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "string-cheese",
+            "meal": "Snacks",
+            "time": "5:20 PM",
+            "kcal": 70,
+            "protein": 6,
+            "carbs": 1,
+            "fat": 4.5,
+            "fiber": 0
           }
         ],
-        "kcal": 2038,
-        "protein": 197,
-        "carbs": 179,
-        "fat": 60,
+        "kcal": 2108,
+        "protein": 203,
+        "carbs": 180,
+        "fat": 65,
         "fiber": 21,
         "sodium": 2690
       },
-      "updated": "2026-12-20T22:18:02Z"
+      "updated": "2026-12-20T22:20:18.898Z"
     }
   }
 }
