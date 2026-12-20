@@ -996,16 +996,29 @@
             "fiber": 3,
             "sodium": 20,
             "basis": "estimate"
+          },
+          {
+            "time": "5:18 PM",
+            "meal": "Dinner",
+            "name": "Chicken penne in vodka sauce w/ cottage cheese & green beans (Mike's ~57% of pot)",
+            "qty": "~57% of pot (4 oz dry penne, 4 oz thigh, 1 cup 365 vodka sauce, 1/2 cup cottage cheese, 1 cup green beans)",
+            "kcal": 505,
+            "protein": 34,
+            "carbs": 65,
+            "fat": 12,
+            "fiber": 7,
+            "sodium": 990,
+            "basis": "estimate"
           }
         ],
-        "kcal": 1533,
-        "protein": 163,
-        "carbs": 114,
-        "fat": 48,
-        "fiber": 14,
-        "sodium": 1700
+        "kcal": 2038,
+        "protein": 197,
+        "carbs": 179,
+        "fat": 60,
+        "fiber": 21,
+        "sodium": 2690
       },
-      "updated": "2026-12-20T18:42:25Z"
+      "updated": "2026-12-20T22:18:02Z"
     }
   }
 }
