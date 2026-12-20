@@ -983,16 +983,29 @@
             "fiber": 0,
             "sodium": 300,
             "basis": "estimate"
+          },
+          {
+            "time": "1:42 PM",
+            "meal": "Snacks",
+            "name": "Mixed fruit bowl (strawberry, blueberry, cantaloupe, honeydew, pineapple, kiwi)",
+            "qty": "~215 g",
+            "kcal": 90,
+            "protein": 2,
+            "carbs": 22,
+            "fat": 1,
+            "fiber": 3,
+            "sodium": 20,
+            "basis": "estimate"
           }
         ],
-        "kcal": 1443,
-        "protein": 161,
-        "carbs": 92,
-        "fat": 47,
-        "fiber": 11,
-        "sodium": 1680
+        "kcal": 1533,
+        "protein": 163,
+        "carbs": 114,
+        "fat": 48,
+        "fiber": 14,
+        "sodium": 1700
       },
-      "updated": "2026-12-20T18:37:39Z"
+      "updated": "2026-12-20T18:42:25Z"
     }
   }
 }
