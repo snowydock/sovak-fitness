@@ -1024,16 +1024,29 @@
             "carbs": 1,
             "fat": 4.5,
             "fiber": 0
+          },
+          {
+            "time": "5:42 PM",
+            "meal": "Snacks",
+            "name": "Drizzilicious mini rice cakes",
+            "qty": "1 serving (0.74 oz)",
+            "kcal": 90,
+            "protein": 1,
+            "carbs": 15,
+            "fat": 3,
+            "fiber": 1,
+            "sodium": 50,
+            "basis": "estimate"
           }
         ],
-        "kcal": 2018,
-        "protein": 194,
-        "carbs": 172,
-        "fat": 62,
-        "fiber": 20,
-        "sodium": 2400
+        "kcal": 2108,
+        "protein": 195,
+        "carbs": 187,
+        "fat": 66,
+        "fiber": 21,
+        "sodium": 2450
       },
-      "updated": "2026-12-20T22:20:18.898Z"
+      "updated": "2026-12-20T22:42:34Z"
     }
   }
 }
