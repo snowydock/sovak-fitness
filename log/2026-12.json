@@ -882,16 +882,31 @@
             "carbs": 4,
             "fat": 2.5,
             "fiber": 1
+          },
+          {
+            "name": "Crystal Farms mozzarella string cheese",
+            "qty": "1 stick",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "string-cheese",
+            "meal": "Snacks",
+            "time": "7:49 PM",
+            "kcal": 70,
+            "protein": 6,
+            "carbs": 1,
+            "fat": 4.5,
+            "fiber": 0
           }
         ],
-        "kcal": 2051,
-        "protein": 178,
-        "carbs": 145,
-        "fat": 88,
+        "kcal": 2121,
+        "protein": 184,
+        "carbs": 146,
+        "fat": 92,
         "fiber": 14,
         "sodium": 3424
       },
-      "updated": "2026-12-20T00:48:01.822Z"
+      "updated": "2026-12-20T00:49:52.888Z"
     }
   }
 }
