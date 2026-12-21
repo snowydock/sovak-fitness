@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower · Volume",
+        "session": "Lower \u00b7 Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A · Volume",
+        "session": "Upper A \u00b7 Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -725,7 +725,7 @@
       },
       "weight": 176.8,
       "lift": {
-        "session": "Upper B · Volume",
+        "session": "Upper B \u00b7 Volume",
         "exercises": [
           {
             "name": "Machine Bench Press",
@@ -1117,21 +1117,34 @@
             "carbs": 4,
             "fat": 2.5,
             "fiber": 1
+          },
+          {
+            "time": "3:01 PM",
+            "meal": "Snacks",
+            "name": "Strawberries & blueberries",
+            "qty": "~1 cup (\u2248130 g strawberries, ~5 blueberries)",
+            "kcal": 45,
+            "protein": 1,
+            "carbs": 11,
+            "fat": 0,
+            "fiber": 3,
+            "sodium": 2,
+            "basis": "estimate"
           }
         ],
-        "kcal": 1033,
-        "protein": 103,
-        "carbs": 91,
+        "kcal": 1078,
+        "protein": 104,
+        "carbs": 102,
         "fat": 30,
-        "fiber": 12,
-        "sodium": 995
+        "fiber": 15,
+        "sodium": 997
       },
       "weight": 175.6,
       "run": {
         "mi": 2,
         "sec": 1440
       },
-      "updated": "2026-12-21T19:57:23.322Z"
+      "updated": "2026-12-21T20:02:16Z"
     },
     "2026-12-22": {
       "food": {
