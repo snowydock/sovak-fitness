@@ -1086,17 +1086,33 @@
             "carbs": 1,
             "fat": 4.5,
             "fiber": 0
+          },
+          {
+            "name": "Overnight oats with blueberries (no flax)",
+            "qty": "1 serving",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "tsk-overnight-oats",
+            "meal": "Breakfast",
+            "time": "8:53 AM",
+            "kcal": 413,
+            "protein": 34,
+            "carbs": 55,
+            "fat": 7,
+            "fiber": 7,
+            "sodium": 170
           }
         ],
-        "kcal": 470,
-        "protein": 39,
-        "carbs": 32,
-        "fat": 21,
-        "fiber": 4,
-        "sodium": 825
+        "kcal": 883,
+        "protein": 73,
+        "carbs": 87,
+        "fat": 28,
+        "fiber": 11,
+        "sodium": 995
       },
       "weight": 175.6,
-      "updated": "2026-12-21T13:53:37.062Z"
+      "updated": "2026-12-21T13:53:41.236Z"
     },
     "2026-12-22": {
       "food": {
