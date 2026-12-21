@@ -1160,12 +1160,27 @@
             "carbs": 71,
             "fat": 1,
             "fiber": 3
+          },
+          {
+            "name": "Chobani Greek yogurt, strawberry",
+            "qty": "1 container (5.3 oz)",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "chobani-strawberry",
+            "meal": "Snacks",
+            "time": "3:21 PM",
+            "kcal": 110,
+            "protein": 11,
+            "carbs": 13,
+            "fat": 1.5,
+            "fiber": 0
           }
         ],
-        "kcal": 1568,
-        "protein": 126,
-        "carbs": 174,
-        "fat": 43,
+        "kcal": 1678,
+        "protein": 137,
+        "carbs": 187,
+        "fat": 45,
         "fiber": 18,
         "sodium": 997
       },
@@ -1174,7 +1189,7 @@
         "mi": 2,
         "sec": 1440
       },
-      "updated": "2026-12-21T20:20:51.020Z"
+      "updated": "2026-12-21T20:21:04.180Z"
     },
     "2026-12-22": {
       "food": {
