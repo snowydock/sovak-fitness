@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower · Volume",
+        "session": "Lower \u00b7 Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A · Volume",
+        "session": "Upper A \u00b7 Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -725,7 +725,7 @@
       },
       "weight": 176.8,
       "lift": {
-        "session": "Upper B · Volume",
+        "session": "Upper B \u00b7 Volume",
         "exercises": [
           {
             "name": "Machine Bench Press",
@@ -1122,7 +1122,7 @@
             "time": "3:01 PM",
             "meal": "Snacks",
             "name": "Strawberries & blueberries",
-            "qty": "~1 cup (≈130 g strawberries, ~5 blueberries)",
+            "qty": "~1 cup (\u2248130 g strawberries, ~5 blueberries)",
             "kcal": 45,
             "protein": 1,
             "carbs": 11,
@@ -1133,7 +1133,7 @@
           },
           {
             "name": "Egg, large",
-            "qty": "2.5 × 1 egg",
+            "qty": "2.5 \u00d7 1 egg",
             "amount": 2.5,
             "unit": "serving",
             "basis": "library",
@@ -1190,21 +1190,34 @@
             "carbs": 7.2,
             "fat": 0,
             "fiber": 0
+          },
+          {
+            "time": "6:09 PM",
+            "meal": "Dinner",
+            "name": "Turkey meatballs (85/15) in vodka sauce over penne",
+            "qty": "3 meatballs (of 14 from 350 g turkey, 1/4 cup breadcrumbs, 1 egg), 1 oz dry penne, 1/2 cup 365 vodka sauce",
+            "kcal": 360,
+            "protein": 20,
+            "carbs": 33,
+            "fat": 17,
+            "fiber": 3,
+            "sodium": 640,
+            "basis": "estimate"
           }
         ],
-        "kcal": 1798,
-        "protein": 157,
-        "carbs": 194,
-        "fat": 45,
-        "fiber": 18,
-        "sodium": 997
+        "kcal": 2158,
+        "protein": 177,
+        "carbs": 227,
+        "fat": 62,
+        "fiber": 21,
+        "sodium": 1637
       },
       "weight": 175.6,
       "run": {
         "mi": 2,
         "sec": 1440
       },
-      "updated": "2026-12-21T22:56:00.391Z"
+      "updated": "2026-12-21T23:09:16Z"
     },
     "2026-12-22": {
       "food": {
