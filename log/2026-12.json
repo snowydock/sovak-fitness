@@ -1175,11 +1175,26 @@
             "carbs": 13,
             "fat": 1.5,
             "fiber": 0
+          },
+          {
+            "name": "Chobani plain nonfat Greek yogurt",
+            "qty": "150 g",
+            "amount": 150,
+            "unit": "g",
+            "basis": "library",
+            "food_id": "chobani-plain-nf",
+            "meal": "Snacks",
+            "time": "3:21 PM",
+            "kcal": 90,
+            "protein": 15,
+            "carbs": 5.4,
+            "fat": 0,
+            "fiber": 0
           }
         ],
-        "kcal": 1678,
-        "protein": 137,
-        "carbs": 187,
+        "kcal": 1768,
+        "protein": 152,
+        "carbs": 192,
         "fat": 45,
         "fiber": 18,
         "sodium": 997
@@ -1189,7 +1204,7 @@
         "mi": 2,
         "sec": 1440
       },
-      "updated": "2026-12-21T20:21:04.180Z"
+      "updated": "2026-12-21T20:21:16.350Z"
     },
     "2026-12-22": {
       "food": {
