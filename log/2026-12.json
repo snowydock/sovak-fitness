@@ -1047,6 +1047,93 @@
         "sodium": 2465
       },
       "updated": "2026-12-20T22:42:34Z"
+    },
+    "2026-12-21": {
+      "food": {
+        "source": "claude",
+        "items": [
+          {
+            "meal": "Lunch",
+            "name": "Taco casserole (795g 93/7 ground turkey)",
+            "qty": "1 serving (1/6 pan)",
+            "amount": 1,
+            "unit": "serving",
+            "kcal": 400,
+            "protein": 33,
+            "carbs": 31,
+            "fat": 16,
+            "fiber": 4,
+            "sodium": 825,
+            "basis": "estimate",
+            "food_id": "tsk-taco-casserole"
+          }
+        ],
+        "kcal": 400,
+        "protein": 33,
+        "carbs": 31,
+        "fat": 16,
+        "fiber": 4,
+        "sodium": 825
+      },
+      "updated": "2026-12-21T00:09:37Z"
+    },
+    "2026-12-22": {
+      "food": {
+        "source": "claude",
+        "items": [
+          {
+            "meal": "Lunch",
+            "name": "Taco casserole (795g 93/7 ground turkey)",
+            "qty": "1 serving (1/6 pan)",
+            "amount": 1,
+            "unit": "serving",
+            "kcal": 400,
+            "protein": 33,
+            "carbs": 31,
+            "fat": 16,
+            "fiber": 4,
+            "sodium": 825,
+            "basis": "estimate",
+            "food_id": "tsk-taco-casserole"
+          }
+        ],
+        "kcal": 400,
+        "protein": 33,
+        "carbs": 31,
+        "fat": 16,
+        "fiber": 4,
+        "sodium": 825
+      },
+      "updated": "2026-12-21T00:09:37Z"
+    },
+    "2026-12-23": {
+      "food": {
+        "source": "claude",
+        "items": [
+          {
+            "meal": "Lunch",
+            "name": "Taco casserole (795g 93/7 ground turkey)",
+            "qty": "1 serving (1/6 pan)",
+            "amount": 1,
+            "unit": "serving",
+            "kcal": 400,
+            "protein": 33,
+            "carbs": 31,
+            "fat": 16,
+            "fiber": 4,
+            "sodium": 825,
+            "basis": "estimate",
+            "food_id": "tsk-taco-casserole"
+          }
+        ],
+        "kcal": 400,
+        "protein": 33,
+        "carbs": 31,
+        "fat": 16,
+        "fiber": 4,
+        "sodium": 825
+      },
+      "updated": "2026-12-21T00:09:37Z"
     }
   }
 }
