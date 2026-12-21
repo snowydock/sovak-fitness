@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower \u00b7 Volume",
+        "session": "Lower · Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A \u00b7 Volume",
+        "session": "Upper A · Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -725,7 +725,7 @@
       },
       "weight": 176.8,
       "lift": {
-        "session": "Upper B \u00b7 Volume",
+        "session": "Upper B · Volume",
         "exercises": [
           {
             "name": "Machine Bench Press",
@@ -906,7 +906,8 @@
         "fiber": 14,
         "sodium": 3424
       },
-      "updated": "2026-12-20T00:49:52.888Z"
+      "updated": "2026-12-21T01:05:37Z",
+      "steps": 11667
     },
     "2026-12-20": {
       "food": {
@@ -1046,7 +1047,8 @@
         "fiber": 21,
         "sodium": 2465
       },
-      "updated": "2026-12-20T22:42:34Z"
+      "updated": "2026-12-21T01:05:37Z",
+      "weight": 176.8
     },
     "2026-12-21": {
       "food": {
