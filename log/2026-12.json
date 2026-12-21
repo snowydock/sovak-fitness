@@ -1145,13 +1145,28 @@
             "carbs": 1,
             "fat": 12,
             "fiber": 0
+          },
+          {
+            "name": "Bibigo cooked sticky white rice",
+            "qty": "1 bowl (210 g)",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "bibigo-rice",
+            "meal": "Lunch",
+            "time": "3:20 PM",
+            "kcal": 310,
+            "protein": 6,
+            "carbs": 71,
+            "fat": 1,
+            "fiber": 3
           }
         ],
-        "kcal": 1258,
-        "protein": 120,
-        "carbs": 103,
-        "fat": 42,
-        "fiber": 15,
+        "kcal": 1568,
+        "protein": 126,
+        "carbs": 174,
+        "fat": 43,
+        "fiber": 18,
         "sodium": 997
       },
       "weight": 175.6,
@@ -1159,7 +1174,7 @@
         "mi": 2,
         "sec": 1440
       },
-      "updated": "2026-12-21T20:20:44.676Z"
+      "updated": "2026-12-21T20:20:51.020Z"
     },
     "2026-12-22": {
       "food": {
