@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower \u00b7 Volume",
+        "session": "Lower · Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A \u00b7 Volume",
+        "session": "Upper A · Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -725,7 +725,7 @@
       },
       "weight": 176.8,
       "lift": {
-        "session": "Upper B \u00b7 Volume",
+        "session": "Upper B · Volume",
         "exercises": [
           {
             "name": "Machine Bench Press",
@@ -1122,7 +1122,7 @@
             "time": "3:01 PM",
             "meal": "Snacks",
             "name": "Strawberries & blueberries",
-            "qty": "~1 cup (\u2248130 g strawberries, ~5 blueberries)",
+            "qty": "~1 cup (≈130 g strawberries, ~5 blueberries)",
             "kcal": 45,
             "protein": 1,
             "carbs": 11,
@@ -1130,12 +1130,27 @@
             "fiber": 3,
             "sodium": 2,
             "basis": "estimate"
+          },
+          {
+            "name": "Egg, large",
+            "qty": "2.5 × 1 egg",
+            "amount": 2.5,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "egg",
+            "meal": "Lunch",
+            "time": "3:20 PM",
+            "kcal": 180,
+            "protein": 15.8,
+            "carbs": 1,
+            "fat": 12,
+            "fiber": 0
           }
         ],
-        "kcal": 1078,
-        "protein": 104,
-        "carbs": 102,
-        "fat": 30,
+        "kcal": 1258,
+        "protein": 120,
+        "carbs": 103,
+        "fat": 42,
         "fiber": 15,
         "sodium": 997
       },
@@ -1144,7 +1159,7 @@
         "mi": 2,
         "sec": 1440
       },
-      "updated": "2026-12-21T20:02:16Z"
+      "updated": "2026-12-21T20:20:44.676Z"
     },
     "2026-12-22": {
       "food": {
