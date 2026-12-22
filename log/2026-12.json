@@ -1316,18 +1316,18 @@
           },
           {
             "name": "Fairlife Nutrition Plan shake (chocolate)",
-            "qty": "1 bottle (11.5 fl oz)",
-            "amount": 1,
+            "qty": "1.5 × 1 bottle (11.5 fl oz)",
+            "amount": 1.5,
             "unit": "serving",
             "basis": "library",
             "food_id": "fairlife-np",
             "meal": "Snacks",
             "time": "9:15 AM",
-            "kcal": 150,
-            "protein": 30,
-            "carbs": 4,
-            "fat": 2.5,
-            "fiber": 1
+            "kcal": 225,
+            "protein": 45,
+            "carbs": 6,
+            "fat": 3.8,
+            "fiber": 1.5
           },
           {
             "name": "Chobani Greek yogurt, strawberry",
@@ -1345,11 +1345,11 @@
             "fiber": 0
           }
         ],
-        "kcal": 1993,
-        "protein": 156,
-        "carbs": 209,
-        "fat": 62,
-        "fiber": 18,
+        "kcal": 2068,
+        "protein": 171,
+        "carbs": 211,
+        "fat": 63,
+        "fiber": 19,
         "sodium": 1635
       },
       "weight": 176.6,
@@ -1392,7 +1392,7 @@
           }
         ]
       },
-      "updated": "2026-12-22T22:04:23.298Z"
+      "updated": "2026-12-22T22:04:30.055Z"
     },
     "2026-12-23": {
       "food": {
