@@ -1390,6 +1390,13 @@
             ]
           },
           {
+            "name": "Cable Lateral Raise",
+            "weight": 25,
+            "sets": [
+              15
+            ]
+          },
+          {
             "name": "Overhead Cable Tricep Ext",
             "weight": 90,
             "sets": [
@@ -1409,7 +1416,7 @@
           }
         ]
       },
-      "updated": "2026-12-22T22:09:32.139Z"
+      "updated": "2026-12-22T22:11:05.834Z"
     },
     "2026-12-23": {
       "food": {
