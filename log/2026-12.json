@@ -1368,7 +1368,20 @@
         "sodium": 1635
       },
       "weight": 176.6,
-      "updated": "2026-12-22T14:15:06.707Z"
+      "lift": {
+        "session": "Upper A",
+        "exercises": [
+          {
+            "name": "Incline DB Press",
+            "weight": 50,
+            "sets": [
+              8,
+              8
+            ]
+          }
+        ]
+      },
+      "updated": "2026-12-22T21:42:17.631Z"
     },
     "2026-12-23": {
       "food": {
