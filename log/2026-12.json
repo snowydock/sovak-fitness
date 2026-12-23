@@ -1501,11 +1501,26 @@
             "carbs": 7.2,
             "fat": 0,
             "fiber": 0
+          },
+          {
+            "name": "Honey",
+            "qty": "10 g",
+            "amount": 10,
+            "unit": "g",
+            "basis": "library",
+            "food_id": "honey",
+            "meal": "Snacks",
+            "time": "12:22 PM",
+            "kcal": 30,
+            "protein": 0,
+            "carbs": 8.2,
+            "fat": 0,
+            "fiber": 0
           }
         ],
-        "kcal": 1153,
+        "kcal": 1183,
         "protein": 123,
-        "carbs": 98,
+        "carbs": 106,
         "fat": 30,
         "fiber": 12,
         "sodium": 995
@@ -1542,7 +1557,7 @@
           }
         ]
       },
-      "updated": "2026-12-23T17:22:41.591Z"
+      "updated": "2026-12-23T17:22:46.857Z"
     }
   }
 }
