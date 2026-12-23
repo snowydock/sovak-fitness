@@ -1440,14 +1440,30 @@
             "sodium": 825,
             "basis": "estimate",
             "food_id": "tsk-taco-casserole"
+          },
+          {
+            "name": "Overnight oats with blueberries (no flax)",
+            "qty": "1 serving",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "tsk-overnight-oats",
+            "meal": "Breakfast",
+            "time": "10:34 AM",
+            "kcal": 413,
+            "protein": 34,
+            "carbs": 55,
+            "fat": 7,
+            "fiber": 7,
+            "sodium": 170
           }
         ],
-        "kcal": 400,
-        "protein": 33,
-        "carbs": 31,
-        "fat": 16,
-        "fiber": 4,
-        "sodium": 825
+        "kcal": 813,
+        "protein": 67,
+        "carbs": 86,
+        "fat": 23,
+        "fiber": 11,
+        "sodium": 995
       },
       "weight": 176.1,
       "lift": {
@@ -1481,7 +1497,7 @@
           }
         ]
       },
-      "updated": "2026-12-23T14:15:32.264Z"
+      "updated": "2026-12-23T15:34:51.918Z"
     }
   }
 }
