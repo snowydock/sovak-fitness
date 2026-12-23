@@ -1551,11 +1551,33 @@
             "fiber": 2,
             "sodium": 920,
             "basis": "estimate"
+          },
+          {
+            "name": "McDonald's Apple Slices",
+            "qty": "1 bag",
+            "kcal": 15,
+            "protein": 0,
+            "carbs": 4,
+            "fat": 0,
+            "fiber": 0,
+            "sodium": 0,
+            "basis": "estimate"
+          },
+          {
+            "name": "McDonald's black coffee",
+            "qty": "1 small",
+            "kcal": 5,
+            "protein": 0,
+            "carbs": 0,
+            "fat": 0,
+            "fiber": 0,
+            "sodium": 0,
+            "basis": "estimate"
           }
         ],
-        "kcal": 2043,
+        "kcal": 2063,
         "protein": 195,
-        "carbs": 157,
+        "carbs": 161,
         "fat": 72,
         "fiber": 16,
         "sodium": 3285
@@ -1592,7 +1614,7 @@
           }
         ]
       },
-      "updated": "2026-12-23T20:57:59Z"
+      "updated": "2026-12-23T20:58:53Z"
     }
   }
 }
