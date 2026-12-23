@@ -1542,45 +1542,36 @@
             "basis": "estimate"
           },
           {
-            "name": "McDonald's McDouble",
-            "qty": "1 burger",
+            "meal": "Dinner",
+            "name": "Chick-fil-A Grilled Chicken Sandwich",
+            "qty": "1 sandwich",
             "kcal": 390,
-            "protein": 22,
-            "carbs": 32,
-            "fat": 20,
-            "fiber": 2,
-            "sodium": 920,
+            "protein": 28,
+            "carbs": 45,
+            "fat": 11,
+            "fiber": 3,
+            "sodium": 765,
             "basis": "estimate"
           },
           {
-            "name": "McDonald's Apple Slices",
-            "qty": "1 bag",
-            "kcal": 15,
+            "meal": "Dinner",
+            "name": "Chick-fil-A Barbeque Sauce",
+            "qty": "1 packet",
+            "kcal": 45,
             "protein": 0,
-            "carbs": 4,
+            "carbs": 11,
             "fat": 0,
             "fiber": 0,
-            "sodium": 0,
-            "basis": "estimate"
-          },
-          {
-            "name": "McDonald's black coffee",
-            "qty": "1 small",
-            "kcal": 5,
-            "protein": 0,
-            "carbs": 0,
-            "fat": 0,
-            "fiber": 0,
-            "sodium": 0,
+            "sodium": 200,
             "basis": "estimate"
           }
         ],
-        "kcal": 2063,
-        "protein": 195,
-        "carbs": 161,
-        "fat": 72,
-        "fiber": 16,
-        "sodium": 3285
+        "kcal": 2088,
+        "protein": 201,
+        "carbs": 181,
+        "fat": 62,
+        "fiber": 17,
+        "sodium": 3330
       },
       "weight": 176.1,
       "lift": {
@@ -1614,7 +1605,7 @@
           }
         ]
       },
-      "updated": "2026-12-23T20:58:53Z"
+      "updated": "2026-12-23T23:34:40Z"
     }
   }
 }
