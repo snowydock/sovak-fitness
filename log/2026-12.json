@@ -1457,12 +1457,13 @@
             "name": "Machine Bench Press",
             "weight": 180,
             "sets": [
+              10,
               10
             ]
           }
         ]
       },
-      "updated": "2026-12-23T13:54:05.843Z"
+      "updated": "2026-12-23T13:57:37.984Z"
     }
   }
 }
