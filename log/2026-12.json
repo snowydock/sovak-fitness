@@ -1531,18 +1531,6 @@
           },
           {
             "meal": "Dinner",
-            "name": "Chick-fil-A Grilled Chicken Sandwich",
-            "qty": "1 sandwich",
-            "kcal": 390,
-            "protein": 28,
-            "carbs": 45,
-            "fat": 11,
-            "fiber": 3,
-            "sodium": 765,
-            "basis": "estimate"
-          },
-          {
-            "meal": "Dinner",
             "name": "Chick-fil-A Mac & Cheese (small)",
             "qty": "1 small (136 g)",
             "kcal": 270,
@@ -1554,24 +1542,23 @@
             "basis": "estimate"
           },
           {
-            "meal": "Dinner",
-            "name": "Chick-fil-A Barbeque Sauce",
-            "qty": "1 packet",
-            "kcal": 45,
-            "protein": 0,
-            "carbs": 11,
-            "fat": 0,
-            "fiber": 0,
-            "sodium": 200,
+            "name": "McDonald's McDouble",
+            "qty": "1 burger",
+            "kcal": 390,
+            "protein": 22,
+            "carbs": 32,
+            "fat": 20,
+            "fiber": 2,
+            "sodium": 920,
             "basis": "estimate"
           }
         ],
-        "kcal": 2088,
-        "protein": 201,
-        "carbs": 181,
-        "fat": 62,
-        "fiber": 17,
-        "sodium": 3330
+        "kcal": 2043,
+        "protein": 195,
+        "carbs": 157,
+        "fat": 72,
+        "fiber": 16,
+        "sodium": 3285
       },
       "weight": 176.1,
       "lift": {
@@ -1605,7 +1592,7 @@
           }
         ]
       },
-      "updated": "2026-12-23T17:26:35Z"
+      "updated": "2026-12-23T20:57:59Z"
     }
   }
 }
