@@ -1449,8 +1449,20 @@
         "fiber": 4,
         "sodium": 825
       },
-      "updated": "2026-12-23T12:11:10Z",
-      "weight": 176.1
+      "weight": 176.1,
+      "lift": {
+        "session": "Upper B",
+        "exercises": [
+          {
+            "name": "Machine Bench Press",
+            "weight": 180,
+            "sets": [
+              10
+            ]
+          }
+        ]
+      },
+      "updated": "2026-12-23T13:54:05.843Z"
     }
   }
 }
