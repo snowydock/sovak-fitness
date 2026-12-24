@@ -1564,14 +1564,26 @@
             "fiber": 0,
             "sodium": 200,
             "basis": "estimate"
+          },
+          {
+            "meal": "Snacks",
+            "name": "Combos Pepperoni Pizza Cracker",
+            "qty": "~3/4 of a 6.3 oz bag (~4.7 oz)",
+            "kcal": 660,
+            "protein": 9,
+            "carbs": 85,
+            "fat": 33,
+            "fiber": 0,
+            "sodium": 1460,
+            "basis": "estimate"
           }
         ],
-        "kcal": 2088,
-        "protein": 201,
-        "carbs": 181,
-        "fat": 62,
+        "kcal": 2748,
+        "protein": 210,
+        "carbs": 266,
+        "fat": 96,
         "fiber": 17,
-        "sodium": 3330
+        "sodium": 4790
       },
       "weight": 176.1,
       "lift": {
@@ -1605,7 +1617,7 @@
           }
         ]
       },
-      "updated": "2026-12-23T23:34:40Z"
+      "updated": "2026-12-24T07:39:24Z"
     }
   }
 }
