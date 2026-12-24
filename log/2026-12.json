@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower \u00b7 Volume",
+        "session": "Lower · Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A \u00b7 Volume",
+        "session": "Upper A · Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -725,7 +725,7 @@
       },
       "weight": 176.8,
       "lift": {
-        "session": "Upper B \u00b7 Volume",
+        "session": "Upper B · Volume",
         "exercises": [
           {
             "name": "Machine Bench Press",
@@ -1122,7 +1122,7 @@
             "time": "3:01 PM",
             "meal": "Snacks",
             "name": "Strawberries & blueberries",
-            "qty": "~1 cup (\u2248130 g strawberries, ~5 blueberries)",
+            "qty": "~1 cup (≈130 g strawberries, ~5 blueberries)",
             "kcal": 45,
             "protein": 1,
             "carbs": 11,
@@ -1133,7 +1133,7 @@
           },
           {
             "name": "Egg, large",
-            "qty": "2.5 \u00d7 1 egg",
+            "qty": "2.5 × 1 egg",
             "amount": 2.5,
             "unit": "serving",
             "basis": "library",
@@ -1258,7 +1258,7 @@
           },
           {
             "name": "Egg, large",
-            "qty": "2.5 \u00d7 1 egg",
+            "qty": "2.5 × 1 egg",
             "amount": 2.5,
             "unit": "serving",
             "basis": "library",
@@ -1316,7 +1316,7 @@
           },
           {
             "name": "Fairlife Nutrition Plan shake (chocolate)",
-            "qty": "2 \u00d7 1 bottle (11.5 fl oz)",
+            "qty": "2 × 1 bottle (11.5 fl oz)",
             "amount": 2,
             "unit": "serving",
             "basis": "library",
@@ -1554,18 +1554,6 @@
             "basis": "estimate"
           },
           {
-            "meal": "Dinner",
-            "name": "Chick-fil-A Barbeque Sauce",
-            "qty": "1 packet",
-            "kcal": 45,
-            "protein": 0,
-            "carbs": 11,
-            "fat": 0,
-            "fiber": 0,
-            "sodium": 200,
-            "basis": "estimate"
-          },
-          {
             "meal": "Snacks",
             "name": "Combos Pepperoni Pizza Cracker",
             "qty": "~3/4 of a 6.3 oz bag (~4.7 oz)",
@@ -1578,12 +1566,12 @@
             "basis": "estimate"
           }
         ],
-        "kcal": 2748,
+        "kcal": 2703,
         "protein": 210,
-        "carbs": 266,
+        "carbs": 255,
         "fat": 96,
         "fiber": 17,
-        "sodium": 4790
+        "sodium": 4590
       },
       "weight": 176.1,
       "lift": {
@@ -1617,7 +1605,7 @@
           }
         ]
       },
-      "updated": "2026-12-24T07:39:24Z"
+      "updated": "2026-12-24T07:40:00.562Z"
     }
   }
 }
