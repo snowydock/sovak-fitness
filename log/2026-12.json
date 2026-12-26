@@ -1675,14 +1675,27 @@
             "fiber": 2,
             "sodium": 310,
             "basis": "estimate"
+          },
+          {
+            "time": "6:56 PM",
+            "meal": "Dinner",
+            "name": "Papa Johns pepperoni pizza (large, original crust)",
+            "qty": "2 slices (1 cut large)",
+            "kcal": 700,
+            "protein": 26,
+            "carbs": 83,
+            "fat": 28,
+            "fiber": 4,
+            "sodium": 1780,
+            "basis": "estimate"
           }
         ],
-        "kcal": 1420,
-        "protein": 146,
-        "carbs": 94,
-        "fat": 50,
-        "fiber": 10,
-        "sodium": 2240
+        "kcal": 2120,
+        "protein": 172,
+        "carbs": 177,
+        "fat": 78,
+        "fiber": 14,
+        "sodium": 4020
       },
       "lift": {
         "session": "Lower",
@@ -1728,7 +1741,7 @@
         "sec": 1680,
         "effort": "easy"
       },
-      "updated": "2026-12-26T21:18:50Z"
+      "updated": "2026-12-26T23:57:07Z"
     }
   }
 }
