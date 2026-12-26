@@ -1678,12 +1678,13 @@
             "name": "Barbell Back Squat",
             "weight": 185,
             "sets": [
+              6,
               6
             ]
           }
         ]
       },
-      "updated": "2026-12-26T20:04:45.692Z"
+      "updated": "2026-12-26T20:07:27.544Z"
     }
   }
 }
