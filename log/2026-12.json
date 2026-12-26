@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower \u00b7 Volume",
+        "session": "Lower · Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A \u00b7 Volume",
+        "session": "Upper A · Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -725,7 +725,7 @@
       },
       "weight": 176.8,
       "lift": {
-        "session": "Upper B \u00b7 Volume",
+        "session": "Upper B · Volume",
         "exercises": [
           {
             "name": "Machine Bench Press",
@@ -1122,7 +1122,7 @@
             "time": "3:01 PM",
             "meal": "Snacks",
             "name": "Strawberries & blueberries",
-            "qty": "~1 cup (\u2248130 g strawberries, ~5 blueberries)",
+            "qty": "~1 cup (≈130 g strawberries, ~5 blueberries)",
             "kcal": 45,
             "protein": 1,
             "carbs": 11,
@@ -1133,7 +1133,7 @@
           },
           {
             "name": "Egg, large",
-            "qty": "2.5 \u00d7 1 egg",
+            "qty": "2.5 × 1 egg",
             "amount": 2.5,
             "unit": "serving",
             "basis": "library",
@@ -1258,7 +1258,7 @@
           },
           {
             "name": "Egg, large",
-            "qty": "2.5 \u00d7 1 egg",
+            "qty": "2.5 × 1 egg",
             "amount": 2.5,
             "unit": "serving",
             "basis": "library",
@@ -1316,7 +1316,7 @@
           },
           {
             "name": "Fairlife Nutrition Plan shake (chocolate)",
-            "qty": "2 \u00d7 1 bottle (11.5 fl oz)",
+            "qty": "2 × 1 bottle (11.5 fl oz)",
             "amount": 2,
             "unit": "serving",
             "basis": "library",
@@ -1606,59 +1606,6 @@
         ]
       },
       "updated": "2026-12-24T07:40:00.562Z"
-    },
-    "2026-12-26": {
-      "food": {
-        "source": "claude",
-        "items": [
-          {
-            "time": "10:03 AM",
-            "meal": "Breakfast",
-            "name": "Egg, ham & cheese English muffin + orange wedges, black coffee",
-            "qty": "1 sandwich, 1/2 orange",
-            "kcal": 420,
-            "protein": 24,
-            "carbs": 37,
-            "fat": 20,
-            "fiber": 3,
-            "sodium": 800,
-            "basis": "estimate"
-          },
-          {
-            "time": "12:56 PM",
-            "meal": "Snacks",
-            "name": "Premier Protein shake (chocolate)",
-            "qty": "1 carton (11 fl oz)",
-            "kcal": 160,
-            "protein": 30,
-            "carbs": 5,
-            "fat": 3,
-            "fiber": 3,
-            "sodium": 200,
-            "basis": "estimate"
-          },
-          {
-            "time": "12:56 PM",
-            "meal": "Snacks",
-            "name": "Oikos Triple Zero Greek yogurt",
-            "qty": "1 cup (5.3 oz)",
-            "kcal": 90,
-            "protein": 15,
-            "carbs": 7,
-            "fat": 0,
-            "fiber": 0,
-            "sodium": 60,
-            "basis": "estimate"
-          }
-        ],
-        "kcal": 670,
-        "protein": 69,
-        "carbs": 49,
-        "fat": 23,
-        "fiber": 6,
-        "sodium": 1060
-      },
-      "updated": "2026-12-26T17:56:59Z"
     }
   }
 }
