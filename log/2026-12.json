@@ -1692,6 +1692,13 @@
             ]
           },
           {
+            "name": "Leg Curl",
+            "weight": 80,
+            "sets": [
+              10
+            ]
+          },
+          {
             "name": "Leg Extension",
             "weight": 90,
             "sets": [
@@ -1701,7 +1708,7 @@
           }
         ]
       },
-      "updated": "2026-12-26T20:23:42.932Z"
+      "updated": "2026-12-26T20:24:48.779Z"
     }
   }
 }
