@@ -1774,16 +1774,29 @@
             "fiber": 2,
             "sodium": 180,
             "basis": "estimate"
+          },
+          {
+            "time": "6:01 AM",
+            "meal": "Breakfast",
+            "name": "Herbed egg bites (airport lounge)",
+            "qty": "6 half pieces (~3 whole bites, ~180 g)",
+            "kcal": 390,
+            "protein": 28,
+            "carbs": 5,
+            "fat": 28,
+            "fiber": 0,
+            "sodium": 880,
+            "basis": "estimate"
           }
         ],
-        "kcal": 331,
-        "protein": 6,
-        "carbs": 77,
-        "fat": 1,
+        "kcal": 721,
+        "protein": 34,
+        "carbs": 82,
+        "fat": 29,
         "fiber": 6,
-        "sodium": 180
+        "sodium": 1060
       },
-      "updated": "2026-12-27T10:54:33Z"
+      "updated": "2026-12-27T11:01:08Z"
     }
   }
 }
