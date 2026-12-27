@@ -1742,6 +1742,34 @@
         "effort": "easy"
       },
       "updated": "2026-12-27T00:08:53Z"
+    },
+    "2026-12-27": {
+      "food": {
+        "source": "claude",
+        "items": [
+          {
+            "name": "Banana, large",
+            "qty": "1 banana",
+            "amount": 1,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "banana",
+            "meal": "Snacks",
+            "time": "5:14 AM",
+            "kcal": 121,
+            "protein": 1.5,
+            "carbs": 31,
+            "fat": 0.4,
+            "fiber": 3.5
+          }
+        ],
+        "kcal": 121,
+        "protein": 2,
+        "carbs": 31,
+        "fat": 0,
+        "fiber": 4
+      },
+      "updated": "2026-12-27T10:14:07.347Z"
     }
   }
 }
