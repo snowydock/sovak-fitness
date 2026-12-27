@@ -1787,16 +1787,29 @@
             "fiber": 0,
             "sodium": 880,
             "basis": "estimate"
+          },
+          {
+            "time": "6:25 AM",
+            "meal": "Snacks",
+            "name": "Cantaloupe & honeydew",
+            "qty": "~1 cup (~170 g)",
+            "kcal": 60,
+            "protein": 1,
+            "carbs": 15,
+            "fat": 0,
+            "fiber": 1,
+            "sodium": 30,
+            "basis": "estimate"
           }
         ],
-        "kcal": 721,
-        "protein": 34,
-        "carbs": 82,
+        "kcal": 781,
+        "protein": 36,
+        "carbs": 97,
         "fat": 29,
         "fiber": 6,
-        "sodium": 1060
+        "sodium": 1090
       },
-      "updated": "2026-12-27T11:01:08Z"
+      "updated": "2026-12-27T11:25:53Z"
     }
   }
 }
