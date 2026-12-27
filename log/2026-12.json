@@ -1826,16 +1826,29 @@
             "fiber": 11,
             "sodium": 1800,
             "basis": "estimate"
+          },
+          {
+            "time": "3:19 PM",
+            "meal": "Snacks",
+            "name": "Fairlife Core Power shake (chocolate, 42 g)",
+            "qty": "1 bottle (14 fl oz)",
+            "kcal": 230,
+            "protein": 42,
+            "carbs": 9,
+            "fat": 3.5,
+            "fiber": 2,
+            "sodium": 260,
+            "basis": "estimate"
           }
         ],
-        "kcal": 1396,
-        "protein": 110,
-        "carbs": 144,
-        "fat": 46,
-        "fiber": 18,
-        "sodium": 3040
+        "kcal": 1626,
+        "protein": 152,
+        "carbs": 153,
+        "fat": 50,
+        "fiber": 20,
+        "sodium": 3300
       },
-      "updated": "2026-12-27T16:50:51Z"
+      "updated": "2026-12-27T20:19:21Z"
     }
   }
 }
