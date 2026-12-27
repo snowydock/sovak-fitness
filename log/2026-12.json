@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower \u00b7 Volume",
+        "session": "Lower · Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A \u00b7 Volume",
+        "session": "Upper A · Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -725,7 +725,7 @@
       },
       "weight": 176.8,
       "lift": {
-        "session": "Upper B \u00b7 Volume",
+        "session": "Upper B · Volume",
         "exercises": [
           {
             "name": "Machine Bench Press",
@@ -1122,7 +1122,7 @@
             "time": "3:01 PM",
             "meal": "Snacks",
             "name": "Strawberries & blueberries",
-            "qty": "~1 cup (\u2248130 g strawberries, ~5 blueberries)",
+            "qty": "~1 cup (≈130 g strawberries, ~5 blueberries)",
             "kcal": 45,
             "protein": 1,
             "carbs": 11,
@@ -1133,7 +1133,7 @@
           },
           {
             "name": "Egg, large",
-            "qty": "2.5 \u00d7 1 egg",
+            "qty": "2.5 × 1 egg",
             "amount": 2.5,
             "unit": "serving",
             "basis": "library",
@@ -1258,7 +1258,7 @@
           },
           {
             "name": "Egg, large",
-            "qty": "2.5 \u00d7 1 egg",
+            "qty": "2.5 × 1 egg",
             "amount": 2.5,
             "unit": "serving",
             "basis": "library",
@@ -1316,7 +1316,7 @@
           },
           {
             "name": "Fairlife Nutrition Plan shake (chocolate)",
-            "qty": "2 \u00d7 1 bottle (11.5 fl oz)",
+            "qty": "2 × 1 bottle (11.5 fl oz)",
             "amount": 2,
             "unit": "serving",
             "basis": "library",
@@ -1679,23 +1679,23 @@
           {
             "time": "6:56 PM",
             "meal": "Dinner",
-            "name": "Papa Johns pepperoni pizza (large, original crust)",
+            "name": "Papa Johns pepperoni pizza (large, thin crust)",
             "qty": "2 slices (1 cut large)",
-            "kcal": 700,
-            "protein": 26,
-            "carbs": 83,
-            "fat": 28,
-            "fiber": 4,
-            "sodium": 1780,
+            "kcal": 550,
+            "protein": 20,
+            "carbs": 44,
+            "fat": 31,
+            "fiber": 2,
+            "sodium": 1300,
             "basis": "estimate"
           }
         ],
-        "kcal": 2120,
-        "protein": 172,
-        "carbs": 177,
-        "fat": 78,
-        "fiber": 14,
-        "sodium": 4020
+        "kcal": 1970,
+        "protein": 166,
+        "carbs": 138,
+        "fat": 80,
+        "fiber": 12,
+        "sodium": 3540
       },
       "lift": {
         "session": "Lower",
@@ -1741,7 +1741,7 @@
         "sec": 1680,
         "effort": "easy"
       },
-      "updated": "2026-12-26T23:57:07Z"
+      "updated": "2026-12-27T00:08:53Z"
     }
   }
 }
