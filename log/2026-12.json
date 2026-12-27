@@ -395,7 +395,7 @@
         "sodium": 1570
       },
       "lift": {
-        "session": "Lower · Volume",
+        "session": "Lower \u00b7 Volume",
         "exercises": [
           {
             "name": "Barbell Back Squat",
@@ -441,7 +441,7 @@
     "2026-12-17": {
       "weight": 176.5,
       "lift": {
-        "session": "Upper A · Volume",
+        "session": "Upper A \u00b7 Volume",
         "exercises": [
           {
             "name": "Incline DB Press",
@@ -725,7 +725,7 @@
       },
       "weight": 176.8,
       "lift": {
-        "session": "Upper B · Volume",
+        "session": "Upper B \u00b7 Volume",
         "exercises": [
           {
             "name": "Machine Bench Press",
@@ -1122,7 +1122,7 @@
             "time": "3:01 PM",
             "meal": "Snacks",
             "name": "Strawberries & blueberries",
-            "qty": "~1 cup (≈130 g strawberries, ~5 blueberries)",
+            "qty": "~1 cup (\u2248130 g strawberries, ~5 blueberries)",
             "kcal": 45,
             "protein": 1,
             "carbs": 11,
@@ -1133,7 +1133,7 @@
           },
           {
             "name": "Egg, large",
-            "qty": "2.5 × 1 egg",
+            "qty": "2.5 \u00d7 1 egg",
             "amount": 2.5,
             "unit": "serving",
             "basis": "library",
@@ -1258,7 +1258,7 @@
           },
           {
             "name": "Egg, large",
-            "qty": "2.5 × 1 egg",
+            "qty": "2.5 \u00d7 1 egg",
             "amount": 2.5,
             "unit": "serving",
             "basis": "library",
@@ -1316,7 +1316,7 @@
           },
           {
             "name": "Fairlife Nutrition Plan shake (chocolate)",
-            "qty": "2 × 1 bottle (11.5 fl oz)",
+            "qty": "2 \u00d7 1 bottle (11.5 fl oz)",
             "amount": 2,
             "unit": "serving",
             "basis": "library",
@@ -1761,15 +1761,29 @@
             "carbs": 31,
             "fat": 0.4,
             "fiber": 3.5
+          },
+          {
+            "time": "5:54 AM",
+            "meal": "Breakfast",
+            "name": "Cinnamon raisin bagel half with jam",
+            "qty": "1/2 bagel, ~1.5 tbsp jam",
+            "kcal": 210,
+            "protein": 5,
+            "carbs": 46,
+            "fat": 1,
+            "fiber": 2,
+            "sodium": 180,
+            "basis": "estimate"
           }
         ],
-        "kcal": 121,
-        "protein": 2,
-        "carbs": 31,
-        "fat": 0,
-        "fiber": 4
+        "kcal": 331,
+        "protein": 6,
+        "carbs": 77,
+        "fat": 1,
+        "fiber": 6,
+        "sodium": 180
       },
-      "updated": "2026-12-27T10:14:07.347Z"
+      "updated": "2026-12-27T10:54:33Z"
     }
   }
 }
