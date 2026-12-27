@@ -1813,16 +1813,29 @@
             "fiber": 0,
             "sodium": 150,
             "basis": "estimate"
+          },
+          {
+            "time": "11:50 AM",
+            "meal": "Lunch",
+            "name": "Chipotle double chicken bowl, no rice (black beans, fajita veggies, tomato + green salsa, romaine)",
+            "qty": "1 bowl",
+            "kcal": 555,
+            "protein": 73,
+            "carbs": 35,
+            "fat": 16,
+            "fiber": 11,
+            "sodium": 1800,
+            "basis": "estimate"
           }
         ],
-        "kcal": 841,
-        "protein": 36,
-        "carbs": 109,
-        "fat": 30,
-        "fiber": 6,
-        "sodium": 1240
+        "kcal": 1396,
+        "protein": 110,
+        "carbs": 144,
+        "fat": 46,
+        "fiber": 18,
+        "sodium": 3040
       },
-      "updated": "2026-12-27T14:26:58Z"
+      "updated": "2026-12-27T16:50:51Z"
     }
   }
 }
