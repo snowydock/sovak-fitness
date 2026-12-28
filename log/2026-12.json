@@ -1605,7 +1605,9 @@
           }
         ]
       },
-      "updated": "2026-12-24T07:40:00.562Z"
+      "updated": "2026-12-28T16:00:17Z",
+      "steps": 14127,
+      "read": true
     },
     "2026-12-26": {
       "food": {
@@ -1741,7 +1743,9 @@
         "sec": 1680,
         "effort": "easy"
       },
-      "updated": "2026-12-27T00:08:53Z"
+      "updated": "2026-12-28T16:00:17Z",
+      "steps": 10128,
+      "read": true
     },
     "2026-12-27": {
       "food": {
@@ -1861,7 +1865,27 @@
         "fiber": 24,
         "sodium": 4270
       },
-      "updated": "2026-12-27T22:56:42Z"
+      "updated": "2026-12-28T16:00:17Z",
+      "steps": 7143,
+      "read": true
+    },
+    "2026-12-24": {
+      "steps": 5101,
+      "read": true,
+      "updated": "2026-12-28T16:00:17Z",
+      "unlogged": true,
+      "notes": "Holiday; food not logged (Mike's call). Counts as a miss."
+    },
+    "2026-12-25": {
+      "steps": 8580,
+      "read": true,
+      "updated": "2026-12-28T16:00:17Z",
+      "unlogged": true,
+      "notes": "Holiday; food not logged (Mike's call). Counts as a miss."
+    },
+    "2026-12-28": {
+      "weight": 176.8,
+      "updated": "2026-12-28T16:00:17Z"
     }
   }
 }
