@@ -1940,21 +1940,6 @@
             "basis": "library",
             "food_id": "egg",
             "meal": "Lunch",
-            "time": "6:15 PM",
-            "kcal": 216,
-            "protein": 18.9,
-            "carbs": 1.2,
-            "fat": 14.4,
-            "fiber": 0
-          },
-          {
-            "name": "Egg, large",
-            "qty": "3 × 1 egg",
-            "amount": 3,
-            "unit": "serving",
-            "basis": "library",
-            "food_id": "egg",
-            "meal": "Lunch",
             "time": "6:16 PM",
             "kcal": 216,
             "protein": 18.9,
@@ -1963,14 +1948,14 @@
             "fiber": 0
           }
         ],
-        "kcal": 1475,
-        "protein": 149,
-        "carbs": 95,
-        "fat": 54,
+        "kcal": 1259,
+        "protein": 130,
+        "carbs": 94,
+        "fat": 40,
         "fiber": 10,
         "sodium": 920
       },
-      "updated": "2026-12-28T23:16:04.111Z"
+      "updated": "2026-12-28T23:16:08.957Z"
     }
   }
 }
