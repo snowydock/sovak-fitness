@@ -1974,16 +1974,29 @@
             "fiber": 0,
             "sodium": 55,
             "basis": "estimate"
+          },
+          {
+            "time": "6:20 PM",
+            "meal": "Dinner",
+            "name": "Chicken sausage pita (Kirkland parmesan & cracked black pepper)",
+            "qty": "1 whole pita (95 g), 2 sausage links (152 g), no cheese",
+            "kcal": 550,
+            "protein": 36,
+            "carbs": 46,
+            "fat": 24.5,
+            "fiber": 3,
+            "sodium": 1790,
+            "basis": "estimate"
           }
         ],
-        "kcal": 1577,
-        "protein": 150,
-        "carbs": 134,
-        "fat": 49,
-        "fiber": 12,
-        "sodium": 975
+        "kcal": 2127,
+        "protein": 186,
+        "carbs": 180,
+        "fat": 73,
+        "fiber": 14,
+        "sodium": 2765
       },
-      "updated": "2026-12-28T23:17:05Z"
+      "updated": "2026-12-28T23:20:19Z"
     }
   }
 }
