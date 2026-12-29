@@ -2055,16 +2055,46 @@
             "carbs": 3,
             "fat": 2.5,
             "fiber": 1
+          },
+          {
+            "name": "Egg, large",
+            "qty": "3 × 1 egg",
+            "amount": 3,
+            "unit": "serving",
+            "basis": "library",
+            "food_id": "egg",
+            "meal": "Dinner",
+            "time": "1:26 PM",
+            "kcal": 216,
+            "protein": 18.9,
+            "carbs": 1.2,
+            "fat": 14.4,
+            "fiber": 0
+          },
+          {
+            "name": "Sourdough bread (generic)",
+            "qty": "60 g",
+            "amount": 60,
+            "unit": "g",
+            "basis": "library",
+            "food_id": "sourdough",
+            "meal": "Dinner",
+            "time": "1:26 PM",
+            "kcal": 173,
+            "protein": 6.6,
+            "carbs": 33.6,
+            "fat": 1.2,
+            "fiber": 1.5
           }
         ],
-        "kcal": 1043,
-        "protein": 111,
-        "carbs": 93,
-        "fat": 26,
-        "fiber": 10,
+        "kcal": 1432,
+        "protein": 137,
+        "carbs": 128,
+        "fat": 41,
+        "fiber": 12,
         "sodium": 920
       },
-      "updated": "2026-12-29T18:25:48.389Z"
+      "updated": "2026-12-29T18:26:07.025Z"
     }
   }
 }
