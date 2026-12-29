@@ -2141,16 +2141,46 @@
             "carbs": 3,
             "fat": 2.5,
             "fiber": 1
+          },
+          {
+            "time": "6:09 PM",
+            "meal": "Snacks",
+            "name": "Sourdough bread (generic)",
+            "qty": "60 g",
+            "amount": 60,
+            "unit": "g",
+            "kcal": 173,
+            "protein": 6.6,
+            "carbs": 33.6,
+            "fat": 1.2,
+            "fiber": 1.5,
+            "basis": "library",
+            "food_id": "sourdough"
+          },
+          {
+            "time": "6:09 PM",
+            "meal": "Snacks",
+            "name": "PB2 powdered peanut butter",
+            "qty": "15 g",
+            "amount": 15,
+            "unit": "g",
+            "kcal": 69,
+            "protein": 7,
+            "carbs": 6,
+            "fat": 2,
+            "fiber": 2,
+            "basis": "library",
+            "food_id": "pb2"
           }
         ],
-        "kcal": 1952,
-        "protein": 194,
-        "carbs": 156,
-        "fat": 62,
-        "fiber": 14,
+        "kcal": 2194,
+        "protein": 207,
+        "carbs": 195,
+        "fat": 65,
+        "fiber": 18,
         "sodium": 1860
       },
-      "updated": "2026-12-29T23:00:30Z"
+      "updated": "2026-12-29T23:09:56Z"
     }
   }
 }
