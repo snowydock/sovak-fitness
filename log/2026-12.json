@@ -2211,12 +2211,14 @@
             "name": "Overhead Cable Tricep Ext",
             "weight": 55,
             "sets": [
+              20,
+              20,
               20
             ]
           }
         ]
       },
-      "updated": "2026-12-30T17:54:57.675Z"
+      "updated": "2026-12-30T18:00:59.001Z"
     }
   }
 }
