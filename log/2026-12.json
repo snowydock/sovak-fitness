@@ -2186,7 +2186,19 @@
     },
     "2026-12-30": {
       "weight": 176.6,
-      "updated": "2026-12-30T12:55:07Z"
+      "lift": {
+        "session": "Upper A · Volume",
+        "exercises": [
+          {
+            "name": "Incline DB Press",
+            "weight": 35,
+            "sets": [
+              16
+            ]
+          }
+        ]
+      },
+      "updated": "2026-12-30T17:33:42.319Z"
     }
   }
 }
