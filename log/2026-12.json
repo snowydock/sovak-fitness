@@ -2397,16 +2397,29 @@
             "fiber": 0,
             "sodium": 130,
             "basis": "estimate"
+          },
+          {
+            "time": "1:15 PM",
+            "meal": "Lunch",
+            "name": "Shakshuka & pancakes, split (Ella's Cafe)",
+            "qty": "1/2 of the table: shakshuka (2 eggs), za'atar pita (~1.5), chopped salad, pancake stack with fruit & ~3 tbsp syrup; coffee logged separately",
+            "kcal": 1060,
+            "protein": 26,
+            "carbs": 138,
+            "fat": 45,
+            "fiber": 12,
+            "sodium": 1950,
+            "basis": "estimate"
           }
         ],
-        "kcal": 833,
-        "protein": 73,
-        "carbs": 96,
-        "fat": 18,
-        "fiber": 8,
-        "sodium": 300
+        "kcal": 1893,
+        "protein": 99,
+        "carbs": 234,
+        "fat": 64,
+        "fiber": 20,
+        "sodium": 2250
       },
-      "updated": "2026-12-31T17:57:50Z"
+      "updated": "2026-12-31T18:15:48Z"
     }
   }
 }
