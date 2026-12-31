@@ -2410,16 +2410,32 @@
             "fiber": 12,
             "sodium": 1950,
             "basis": "estimate"
+          },
+          {
+            "time": "6:00 PM",
+            "meal": "Dinner",
+            "name": "NYC pepperoni slice",
+            "qty": "2 \u00d7 1 slice",
+            "amount": 2,
+            "unit": "serving",
+            "kcal": 880,
+            "protein": 36,
+            "carbs": 96,
+            "fat": 38,
+            "fiber": 4,
+            "sodium": 1900,
+            "basis": "library",
+            "food_id": "nyc-pepperoni-slice"
           }
         ],
-        "kcal": 1893,
-        "protein": 99,
-        "carbs": 234,
-        "fat": 64,
-        "fiber": 20,
-        "sodium": 2250
+        "kcal": 2773,
+        "protein": 135,
+        "carbs": 330,
+        "fat": 102,
+        "fiber": 24,
+        "sodium": 4150
       },
-      "updated": "2026-12-31T18:15:48Z"
+      "updated": "2026-12-31T23:00:04Z"
     }
   }
 }
