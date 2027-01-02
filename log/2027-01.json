@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "days": {
+    "2027-01-02": {
+      "food": {
+        "source": "claude",
+        "items": [
+          {
+            "time": "8:20 AM",
+            "meal": "Breakfast",
+            "name": "Bacon, egg & cheese on an everything bagel (Birch Coffee, LGA)",
+            "qty": "1 sandwich",
+            "kcal": 610,
+            "protein": 30,
+            "carbs": 60,
+            "fat": 27,
+            "fiber": 3,
+            "sodium": 1250,
+            "basis": "estimate"
+          },
+          {
+            "time": "8:20 AM",
+            "meal": "Breakfast",
+            "name": "Flat white (Birch Coffee, LGA)",
+            "qty": "1 (~8 oz), assumed whole milk",
+            "kcal": 120,
+            "protein": 6,
+            "carbs": 9,
+            "fat": 6,
+            "fiber": 0,
+            "sodium": 90,
+            "basis": "estimate"
+          }
+        ],
+        "kcal": 730,
+        "protein": 36,
+        "carbs": 69,
+        "fat": 33,
+        "fiber": 3,
+        "sodium": 1340
+      },
+      "updated": "2027-01-02T13:20:04Z"
+    }
+  }
+}
